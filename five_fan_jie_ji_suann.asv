@@ -1,0 +1,46 @@
+% 定义平移矩阵函数
+
+close all
+clear
+clc
+% 定义 r0 矩
+r0 = eye(4);
+rm1 = [0.939 0.336 0.059 0.0000 ; -0.3420 0.925 0.1631 0.0000 ; 0.00 -0.1736 0.9848 0.00 ; 8.0000 22.7783 16.2430 1.0000 ];
+% 定义误差函数
+function error = error_func(params)
+
+x=params(1);
+y=params(2);
+m1=params(3);
+m2=params(4);
+
+r0=[1 0 0 0;0 1 0 0;0 0 1 0;0 0 0 1];%齐次矩阵r4，坐标是0,0,0，方向是x，y，z
+
+j3=r0*transl(0,0,0)* transl(0,y,0)*transl(0,0,9)* transl(x,0,0); %先平移-2，然后x旋转90度。
+  j9_expr=j3*transl(-2,0,23)*trotx(m1)*transl(0,0,-16)*trotz(m2);%把j3坐标系在旋转60度，就是joint的作用。最后在y轴平移-10.
+
+
+
+ 
+    rm1 = [0.939 0.336 0.059 0.0000 ; -0.3420 0.925 0.1631 0.0000 ; 0.00 -0.1736 0.9848 0.00 ; 8.0000 22.7783 16.2430 1.0000 ];
+    j9_known = rm1;
+    % 计算误差
+    error = reshape(j9_expr - j9_known, 16, 1);
+end
+
+% 初始猜测值
+initial_guess = [4, 5,pi/20, pi/30];
+
+% 使用 fsolve 进行数值求解
+options = optimoptions('fsolve', 'Display', 'iter');
+solutions = fsolve(@error_func, initial_guess, options);
+
+% 提取解
+a_sol = solutions(1);
+b_sol = solutions(2);
+c_sol = solutions(3);
+d_sol = solutions(4);
+
+% 打印结果
+fprintf('a = %.4f 度, b = %.4f 度\n',mod((a_sol),360),mod( (b_sol),360));
+    

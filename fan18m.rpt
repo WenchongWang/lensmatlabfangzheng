@@ -1,0 +1,918 @@
+下面是支持这个控制的D:\Program Files\CGTech\VERICUT 9.0.1\library\fan18m.ctl 字/值 .
+
+
+已用的字符/值
+----------------
+字符/值 (条件)                   宏                        使用后扫描
+-------------------------      -----                     ---- ----- -----
+G 7.1 (A *)                    CylindricalInterpolat 1   No   No   
+G 7.1 (A 0)                    CylindricalInterpolat 0   No   No   
+G 7.1 (B *)                    CylindricalInterpolat 1   No   No   
+G 7.1 (C *)                    CylindricalInterpolat 1   No   No   
+G 0 * *                        变量: 4001 = *
+G 0 * *                        变量: 4201 = *
+G 0 * *                        MotionRapid               No   No   
+G 1 * *                        变量: 4001 = *
+G 1 * *                        变量: 4201 = *
+G 1 * *                        MotionLinear              No   No   
+G 2 * *                        变量: 4001 = *
+G 2 * *                        变量: 4201 = *
+G 2 * *                        MotionCW                  No   No   
+G 3 * *                        变量: 4001 = *
+G 3 * *                        变量: 4201 = *
+G 3 * *                        MotionCCW                 No   No   
+G 5 * *                        IgnoreMacro               No   No   
+G 5.1 * *                      IgnoreMacro               No   No   
+G 6.2 * *                      变量: 4001 = *
+G 6.2 * *                      变量: 4201 = *
+G 6.2 * *                      MotionNurbs               No   No   
+G 7.1 (B 0)                    CylindricalInterpolat 0   No   No   
+G 7.1 (C 0)                    CylindricalInterpolat 0   No   No   
+G 7.1 * *                      Unsupported               No   No   
+G 9 * *                        IgnoreMacro               No   No   
+G 12.1 112 * *                 变量: 4026 = *
+G 12.1 112 * *                 变量: 4226 = *
+G 12.1 112 * *                 WorkCoordCValue       V   No   No   
+G 12.1 112 * *                 SiemensShiftOffsetB       No   No   
+G 12.1 112 * *                 PolarInterpolation    1   No   No   
+G 13.1 113 * *                 变量: 4026 = *
+G 13.1 113 * *                 变量: 4226 = *
+G 13.1 113 * *                 WorkCoordCValue       0   No   No   
+G 13.1 113 * *                 SiemensShiftOffsetB       No   No   
+G 13.1 113 * *                 PolarInterpolation    0   No   No   
+G 15 * *                       变量: 4017 = *
+G 15 * *                       变量: 4217 = *
+G 15 * *                       SetPolarInput         0   No   No   
+G 16 * *                       变量: 4017 = *
+G 16 * *                       变量: 4217 = *
+G 16 * *                       SetPolarInput         1   No   No   
+G 17 * *                       变量: 4002 = *
+G 17 * *                       变量: 4202 = *
+G 17 * *                       MotionPlaneXY             No   No   
+G 18 * *                       变量: 4002 = *
+G 18 * *                       变量: 4202 = *
+G 18 * *                       MotionPlaneZX             No   No   
+G 19 * *                       变量: 4002 = *
+G 19 * *                       变量: 4202 = *
+G 19 * *                       MotionPlaneYZ             No   No   
+G 20 * *                       变量: 4006 = *
+G 20 * *                       变量: 4206 = *
+G 20 * *                       UnitsInch                 No   No   
+G 21 * *                       变量: 4006 = *
+G 21 * *                       变量: 4206 = *
+G 21 * *                       UnitsMetric               No   No   
+G 23 * *                       IgnoreMacro               No   No   
+G 25 26 * *                    IgnoreMacro               No   No   
+G 31 * *                       Probe                   T No   No   
+G 31 * *                       BlockFinish               No   Yes  
+G 31 * *                       变量: 5061 = #5041
+G 31 * *                       变量: 5062 = #5042
+G 31 * *                       变量: 5063 = #5043
+G 31 * *                       变量: 5064 = #5044
+G 31 * *                       变量: 5065 = #5045
+G 31 * *                       变量: 5066 = #5046
+G 31 * *                       变量: 5067 = #5047
+G 31 * *                       变量: 5068 = #5048
+G 31 * *                       变量: 5069 = #5049
+G 40.1 * *                     IgnoreMacro               No   No   
+G 43 * *                       变量: 4008 = *
+G 43 * *                       变量: 4208 = *
+G 43 * *                       TurnOnOffGagePivotOff 1   No   No   
+G 43 * *                       TurnOnOffGageOffset   1 T No   No   
+G 43.1 * *                     变量: 4008 = *
+G 43.1 * *                     变量: 4208 = *
+G 43.1 * *                     TurnOnOffGagePivotOff 1   No   No   
+G 43.1 * *                     TurnOnOffGageOffset   1   No   No   
+G 43.1 * *                     RtcpOn                    No   No   
+G 43.1 * *                     RtcpMode              2   No   No   
+G 43.1 * *                     UpdateRotaryOffsets       No   No   
+G 43.4 * *                     变量: 4008 = *
+G 43.4 * *                     变量: 4208 = *
+G 43.4 * *                     TurnOnOffGagePivotOff 1   No   No   
+G 43.4 * *                     TurnOnOffGageOffset   1   No   No   
+G 43.4 * *                     RtcpMode              1   No   No   
+G 43.4 * *                     RpcpMode              1   No   No   
+G 43.4 * *                     DynamicWorkOffsetsMod 1   No   No   
+G 43.4 * *                     RotaryControlPointOnO 1   No   No   
+G 43.4 * *                     DynamicWorkOffsets    1   No   No   
+G 43.4 * *                     UpdateRotaryOffsets       No   No   
+G 44 * *                       变量: 4008 = *
+G 44 * *                       变量: 4208 = *
+G 44 * *                       TurnOnOffGagePivotOff 1   No   No   
+G 44 * *                       TurnOnOffGageOffset   1   No   No   
+G 45 * *                       CutterCompLong            No   No   
+G 46 * *                       CutterCompShort           No   No   
+G 47 * *                       CutterCompDoubleLong      No   No   
+G 49 (G 28)                    变量: 4008 = *
+G 49 (G 28)                    变量: 4208 = *
+G 49 (G 28)                    ShortLongOffsetReset      No   No   
+G 49 (G 28)                    RotaryControlPointOnO 0   No   No   
+G 49 (G 28)                    TurnOnOffGagePivotOff 0   No   No   
+G 49 (G 28)                    TurnOnOffGageOffset   0 T No   Yes  
+G 48 * *                       CutterCompDoubleShort     No   No   
+G 49 * *                       变量: 4008 = *
+G 49 * *                       变量: 4208 = *
+G 49 * *                       ShortLongOffsetReset      No   No   
+G 49 * *                       RotaryControlPointOnO 0   No   No   
+G 49 * *                       TurnOnOffGagePivotOff 0   No   No   
+G 49 * *                       TurnOnOffGageOffset   0 T No   No   
+G 50 * *                       IgnoreMacro               No   No   
+G 50.1 * *                     变量: 4018 = *
+G 50.1 * *                     变量: 4218 = *
+G 50.1 * *                     NullMacro                 No   No   
+G 50.2 * *                     IgnoreMacro               No   No   
+G 51.1 * *                     变量: 4018 = *
+G 51.1 * *                     变量: 4218 = *
+G 51.1 * *                     NullMacro                 No   No   
+G 53 * *                       NullMacro                 No   No   
+G 53.1 * *                     AAxisMotion           V   No   No   
+G 53.1 * *                     BAxisMotion           V   No   No   
+G 53.1 * *                     CAxisMotion           V   No   No   
+G 61 * *                       变量: 4015 = *
+G 61 * *                       变量: 4215 = *
+G 61 * *                       IgnoreMacro               No   No   
+G 62 * *                       变量: 4015 = *
+G 62 * *                       变量: 4215 = *
+G 62 * *                       IgnoreMacro               No   No   
+G 63 * *                       变量: 4015 = *
+G 63 * *                       变量: 4215 = *
+G 63 * *                       IgnoreMacro               No   No   
+G 64 * *                       变量: 4015 = *
+G 64 * *                       变量: 4215 = *
+G 64 * *                       IgnoreMacro               No   No   
+G 65 * *                       MacroVarState         1   No   No   
+G 65 * *                       CallNCMacro               No   Yes  
+G 66 * *                       变量: 4012 = *
+G 66 * *                       变量: 4212 = *
+G 66 * *                       MacroVarState         1   No   No   
+G 66 * *                       CallNCMacroMotion         No   Yes  
+G 66.1 * *                     变量: 4012 = *
+G 66.1 * *                     变量: 4212 = *
+G 66.1 * *                     MacroVarState         1   No   No   
+G 66.1 * *                     CallNCMacroBlock          No   Yes  
+G 67 * *                       变量: 4012 = *
+G 67 * *                       变量: 4212 = *
+G 67 * *                       MacroVarState         0   No   No   
+G 67 * *                       VarsUpdateMacroVars   0   No   Yes  
+G 67 * *                       CallNCMacroCancel         No   Yes  
+G 80.8 * *                     IgnoreMacro               No   No   
+G 90 * *                       变量: 4003 = *
+G 90 * *                       变量: 4203 = *
+G 90 * *                       ModeAbsolute              No   No   
+G 90 * *                       Optimizable               No   No   
+G 91 * *                       变量: 4003 = *
+G 91 * *                       变量: 4203 = *
+G 91 * *                       ModeIncremental           No   No   
+G 91 * *                       Optimizable               No   No   
+G 93 * *                       变量: 4005 = *
+G 93 * *                       变量: 4205 = *
+G 93 * *                       FeedModeTime              No   No   
+G 93 * *                       Optimizable               No   No   
+G 94 * *                       变量: 4005 = *
+G 94 * *                       变量: 4205 = *
+G 94 * *                       FeedModeMinute            No   No   
+G 94 * *                       Optimizable               No   No   
+G 95 * *                       变量: 4005 = *
+G 95 * *                       变量: 4205 = *
+G 95 * *                       FeedModeRevolution        No   No   
+G 95 * *                       Optimizable               No   No   
+G 96 * *                       变量: 4013 = *
+G 96 * *                       ConstantSurfaceSpeedM     No   No   
+G 97 * *                       变量: 4013 = *
+G 97 * *                       变量: 4213 = *
+G 97 * *                       RPMMode                   No   No   
+G 107 (A *)                    CylindricalInterpolat 1   No   No   
+G 107 (A 0)                    CylindricalInterpolat 0   No   No   
+G 107 (B *)                    CylindricalInterpolat 1   No   No   
+G 107 (B 0)                    CylindricalInterpolat 0   No   No   
+G 107 (C *)                    CylindricalInterpolat 1   No   No   
+G 107 (C 0)                    CylindricalInterpolat 0   No   No   
+G 10 (L 10)                    SetTableValues          T No   No   
+G 10 (L 12)                    SetTableValues          T No   No   
+G 10 (L 2)                     SetWorkCoord              No   No   
+G 10 (L 2)                     AutosetTableAxisVars    T No   No   
+G 10 (L 2) and (变量: 4014 5 SetWorkCoord              No   No   
+G 10 (L 2) and (变量: 4014 5 WorkCoord             V   No   No   
+G 10 (L 2) and (变量: 4014 5 AutosetTableAxisVars    T No   No   
+G 10 (L 20) and (P 1-48)       SetAdditionalWorkCoor     No   No   
+G 10 (L 20) and (P 1-48)       AutosetTableAxisVarsA   T No   No   
+G 10 (L 20) and (P 1-48)       TableSubRegisterValue 2   No   No   
+G 10 (L 20) and (P 1-48)       AutosetTableAxisVarsA   T No   No   
+G 10 (L 20) and (P 1-48)       TableSubRegisterValue 1   No   Yes  
+G 10 (L 20) and (P 49-300)     SetAdditionalWorkCoor     No   No   
+G 10 (L 20) and (P 49-300)     TableSubRegisterValue 2   No   No   
+G 10 (L 20) and (P 49-300)     AutosetTableAxisVarsA   T No   No   
+G 10 (L 20) and (P 49-300)     TableSubRegisterValue 1   No   Yes  
+G 10 (L 20) and (变量: 4014  SetAdditionalWorkCoor     No   No   
+G 10 (L 20) and (变量: 4014  WorkCoord             V   No   No   
+G 10 (L 20) and (变量: 4014  AutosetTableAxisVarsA   T No   No   
+G 10 (L 20) and (变量: 4014  TableSubRegisterValue 2   No   No   
+G 10 (L 20) and (变量: 4014  AutosetTableAxisVarsA   T No   No   
+G 10 (L 20) and (变量: 4014  TableSubRegisterValue 1   No   Yes  
+G 10 (L 20) and (变量: 4014  SetAdditionalWorkCoor     No   No   
+G 10 (L 20) and (变量: 4014  WorkCoord             V   No   No   
+G 10 (L 20) and (变量: 4014  TableSubRegisterValue 2   No   No   
+G 10 (L 20) and (变量: 4014  AutosetTableAxisVarsA   T No   No   
+G 10 (L 20) and (变量: 4014  TableSubRegisterValue 1   No   Yes  
+G 10 (L 21)                    SetAdditionalWorkCoor     No   No   
+G 10 (L 21)                    TableSubRegisterValue 1   No   No   
+G 10 (L 21)                    AutosetTableAxisVars    T No   No   
+G 4 * *                        DwellMacro                No   No   
+G 12.2 * *                     CycleMillPocketType  12   No   No   
+G 13.2 * *                     CycleMillPocketType  13   No   No   
+G 80 (变量: 4005 95)         变量: 4009 = *
+G 80 (变量: 4005 95)         变量: 4209 = *
+G 80 (变量: 4005 95)         FeedModeRevolution        No   No   
+G 80 (变量: 4005 95)         CyclesCancel              No   No   
+G 80 (变量: 4005 94)         变量: 4009 = *
+G 80 (变量: 4005 94)         变量: 4209 = *
+G 80 (变量: 4005 94)         FeedModeMinute            No   No   
+G 80 (变量: 4005 94)         CyclesCancel              No   No   
+G 28 * *                       变量: 4008 = 49
+G 28 * *                       变量: 4208 = 49
+G 28 * *                       RotaryControlPointOnO 0   No   No   
+G 28 * *                       ReferencePointIndex   1   No   Yes  
+G 28 * *                       ProcessMotion             No   Yes  
+G 41 (I *)                     变量: 4007 = *
+G 41 (I *)                     变量: 4207 = *
+G 41 (I *)                     CutterComp3d              No   No   
+G 41 (J *)                     变量: 4007 = *
+G 41 (J *)                     变量: 4207 = *
+G 41 (J *)                     CutterComp3d              No   No   
+G 41 (K *)                     变量: 4007 = *
+G 41 (K *)                     变量: 4207 = *
+G 41 (K *)                     CutterComp3d              No   No   
+G 30 (P *)                     ErrorMacro              T No   No   
+G 30 (P *)                     变量: 4008 = 49
+G 30 (P *)                     变量: 4208 = 49
+G 30 (P *)                     RotaryControlPointOnO 0   No   No   
+G 30 (P *)                     ReferencePointIndex   2   No   Yes  
+G 30 (P *)                     ProcessMotion             No   Yes  
+G 30 (P 2)                     变量: 4008 = 49
+G 30 (P 2)                     变量: 4208 = 49
+G 30 (P 2)                     RotaryControlPointOnO 0   No   No   
+G 30 (P 2)                     ReferencePointIndex   2   No   Yes  
+G 30 (P 2)                     ProcessMotion             No   Yes  
+G 30 (P 3)                     变量: 4008 = 49
+G 30 (P 3)                     变量: 4208 = 49
+G 30 (P 3)                     RotaryControlPointOnO 0   No   No   
+G 30 (P 3)                     ReferencePointIndex   3   No   Yes  
+G 30 (P 3)                     ProcessMotion             No   Yes  
+G 30 (P 4)                     变量: 4008 = 49
+G 30 (P 4)                     变量: 4208 = 49
+G 30 (P 4)                     RotaryControlPointOnO 0   No   No   
+G 30 (P 4)                     ReferencePointIndex   4   No   Yes  
+G 30 (P 4)                     ProcessMotion             No   Yes  
+G 40 * *                       变量: 4007 = *
+G 40 * *                       变量: 4207 = *
+G 40 * *                       CutterCompOff             No   No   
+G 40 * *                       Cancel3dToolOffset        No   No   
+G 69 (变量: 4016 68.2) and ( MessageMacro          1 T No   No   
+G 69 (变量: 4016 68.2) and ( StopUnconditional         No   No   
+G 68 (I *)                     变量: 4016 = *
+G 68 (I *)                     变量: 4216 = *
+G 68 (I *)                     FanucRotationPlaneLoc     No   No   交换
+G 68 (J *)                     变量: 4016 = *
+G 68 (J *)                     变量: 4216 = *
+G 68 (J *)                     FanucRotationPlaneLoc     No   No   交换
+G 68 (K *)                     变量: 4016 = *
+G 68 (K *)                     变量: 4216 = *
+G 68 (K *)                     FanucRotationPlaneLoc     No   No   交换
+G 54.4 (P 0)                   变量: 4033 = 0
+G 54.4 (P 0)                   变量: 4233 = 0
+G 54.4 (P 0)                   RotationPlaneCancelRe     No   No   
+G 54.4 (P 0) and (变量: 4008 MessageMacro          2 T No   No   
+G 54.4 (P 0) and (变量: 4008 StopUnconditional         No   No   
+G 54.4 (P 1-7)                 变量: 4033 = *
+G 54.4 (P 1-7)                 变量: 4233 = *
+G 54.4 * *                     NullMacro                 No   No   
+G 55-59 (变量: 5500 >0)      MessageMacro          1 T No   No   
+G 55-59 * *                    变量: 4014 = *
+G 55-59 * *                    变量: 4214 = *
+G 55-59 * *                    TableSubRegisterValue 1   No   No   
+G 55-59 * *                    WorkCoord               T No   No   
+G 30 not (P *)                 变量: 4008 = 49
+G 30 not (P *)                 变量: 4208 = 49
+G 30 not (P *)                 RotaryControlPointOnO 0   No   No   
+G 30 not (P *)                 ReferencePointIndex   2   No   Yes  
+G 30 not (P *)                 ProcessMotion             No   Yes  
+G 54 (P *)                     变量: 4014 = *
+G 54 (P *)                     变量: 4214 = *
+G 54 (P *)                     TableSubRegisterValue 1   No   No   
+G 54 (P *)                     AdditionalWorkCoord     T No   No   
+G 41 * *                       变量: 4007 = *
+G 41 * *                       变量: 4207 = *
+G 41 * *                       CutterCompLeft            No   No   
+G 54.1 (变量: 5500 >0)       MessageMacro          1 T No   No   
+G 54 (变量: 5500 >0)         MessageMacro          1 T No   No   
+G 42 * *                       变量: 4007 = *
+G 42 * *                       变量: 4207 = *
+G 42 * *                       CutterCompRight           No   No   
+G 52 * *                       AbsoluteShiftNum          No   No   
+G 54 * *                       变量: 4014 = *
+G 54 * *                       变量: 4214 = *
+G 54 * *                       TableSubRegisterValue 1   No   No   
+G 54 * *                       WorkCoord               T No   No   
+G 54.1 * *                     变量: 4014 = *
+G 54.1 * *                     变量: 4214 = *
+G 54.1 * *                     AdditionalWorkCoord     T No   No   
+G 54.2 * *                     变量: 4014 = *
+G 54.2 * *                     变量: 4214 = *
+G 54.2 * *                     SecondaryWorkCoord      T No   No   
+G 68 * *                       变量: 4016 = *
+G 68 * *                       变量: 4216 = *
+G 68 * *                       RotateMacro               No   No   
+G 68.2 * *                     变量: 4016 = *
+G 68.2 * *                     变量: 4216 = *
+G 68.2 * *                     WorkingPlaneDWO       0 T No   No   
+G 69 * *                       变量: 4016 = *
+G 69 * *                       变量: 4216 = *
+G 69 * *                       RotateCancel              No   No   
+G 69 * *                       WorkingPlaneCancel        No   No   
+G 69 * *                       RotationPlaneCancelRe     No   No   
+G 73 * *                       变量: 4009 = *
+G 73 * *                       变量: 4209 = *
+G 73 * *                       CyclesDeep                No   No   
+G 73 * *                       CycleStepUpMode       1   No   No   
+G 74 * *                       变量: 4009 = *
+G 74 * *                       变量: 4209 = *
+G 74 * *                       FeedModeRevolution        No   No   
+G 74 * *                       CyclesTap                 No   No   
+G 76 * *                       变量: 4009 = *
+G 76 * *                       变量: 4209 = *
+G 76 * *                       CyclesBoreOrient          No   No   
+G 80 * *                       变量: 4009 = *
+G 80 * *                       变量: 4209 = *
+G 80 * *                       CyclesCancel              No   No   
+G 81 * *                       变量: 4009 = *
+G 81 * *                       变量: 4209 = *
+G 81 * *                       CyclesDrill               No   No   
+G 82 * *                       变量: 4009 = *
+G 82 * *                       变量: 4209 = *
+G 82 * *                       CyclesFace                No   No   
+G 83 * *                       变量: 4009 = *
+G 83 * *                       变量: 4209 = *
+G 83 * *                       CyclesDeep                No   No   
+G 83 * *                       CycleStepUpMode       0   No   No   
+G 84 * *                       变量: 4009 = *
+G 84 * *                       变量: 4209 = *
+G 84 * *                       CyclesTap                 No   No   
+G 84.2 * *                     变量: 4009 = *
+G 84.2 * *                     变量: 4209 = *
+G 84.2 * *                     CyclesTap                 No   No   
+G 84.3 * *                     变量: 4009 = *
+G 84.3 * *                     变量: 4209 = *
+G 84.3 * *                     CyclesTap                 No   No   
+G 85 * *                       变量: 4009 = *
+G 85 * *                       变量: 4209 = *
+G 85 * *                       CyclesBore                No   No   
+G 86 * *                       变量: 4009 = *
+G 86 * *                       变量: 4209 = *
+G 86 * *                       CyclesBoreOrient          No   No   
+G 86 * *                       CycleBoreShiftFlags     T No   No   
+G 86 * *                       CycleBoreSpindleOnOff   T No   No   
+G 87 * *                       变量: 4009 = *
+G 87 * *                       变量: 4209 = *
+G 87 * *                       CycleBoreShiftFlags     T No   No   
+G 87 * *                       CycleBoreSpindleOnOff   T No   No   
+G 88 * *                       变量: 4009 = *
+G 88 * *                       变量: 4209 = *
+G 88 * *                       CyclesBoreOrient          No   No   
+G 89 * *                       变量: 4009 = *
+G 89 * *                       变量: 4209 = *
+G 89 * *                       CyclesBoreDrag            No   No   
+G 89 * *                       CycleBoreShiftFlags     T No   No   
+G 89 * *                       CycleBoreSpindleOnOff   T No   No   
+G 92 * *                       ChangeWorkCoord           No   No   
+G 98 * *                       变量: 4010 = *
+G 98 * *                       变量: 4210 = *
+G 98 * *                       SetCycleRetractLevel  0 T No   No   
+G 99 * *                       变量: 4010 = *
+G 99 * *                       变量: 4210 = *
+G 99 * *                       SetCycleRetractLevel  0 T No   No   
+G 107 * *                      Unsupported               No   No   
+G * * *                        Unsupported               No   No   
+M 0 * *                        StopProgram               No   Yes  
+M 1 * *                        StopOptional              No   Yes  
+M 2 * *                        EndProgramRewindSpeci     No   Yes  
+M 3 * *                        ActiveSpindleActiveTo     No   No   
+M 3 * *                        ActiveSpindleDir        T No   No   
+M 3 * *                        ActiveSpindleOnOff    1   No   No   
+M 4 * *                        ActiveSpindleActiveTo     No   No   
+M 4 * *                        ActiveSpindleDir        T No   No   
+M 4 * *                        ActiveSpindleOnOff    1   No   No   
+M 5 * *                        ActiveSpindleCompName   T No   No   
+M 5 * *                        ActiveSpindleOnOff    0   No   Yes  
+M 6 * *                        ToolChangeMachineSubr     No   No   
+M 7 * *                        CoolantMist               No   No   
+M 8 * *                        CoolantFlood              No   No   
+M 9 * *                        CoolantOff                No   Yes  
+M 10 11 * *                    IgnoreMacro               No   No   
+M 19 * *                       ActiveSpindleOnOff    0   No   No   
+M 30 * *                       ActiveSpindleOnOff    0   No   No   
+M 30 * *                       EndProgramRewindSpeci     No   Yes  
+M 98 (H *) and not (P *)       CallSubCurrent            No   No   
+M 98 (P *)                     CallSub                   No   No   
+M 98 * *                       Unsupported               No   No   
+M 99 (P *)                     ReturnFromSub             No   Yes  
+M 99 (P *)                     GotoJumpForwardBackwa V   No   Yes  
+M 99 * *                       ReturnFromSub             No   Yes  
+M 198 (H *) and not (P *)      CallSubCurrent            No   No   
+M 198 (P *)                    CallSub                   No   No   
+M 198 * *                      Unsupported               No   No   
+M * * *                        Unsupported               No   No   
+,C * * *                       CornerMode            1   No   No   
+,C * * *                       CornerValue               No   No   
+,C * * *                       CornerMode            0   No   Yes  
+,R * * *                       CornerMode            2   No   No   
+,R * * *                       CornerValue               No   No   
+,R * * *                       CornerMode            0   No   Yes  
+VAR: 10001 = * * *             TableIndex            1   No   No   
+VAR: 10001 = * * *             TableValues               No   No   
+VAR: 10001 = * * *             SetTableValues          T No   No   
+VAR: 12001 = * * *             TableIndex            1   No   No   
+VAR: 12001 = * * *             TableValues               No   No   
+VAR: 12001 = * * *             SetTableValues          T No   No   
+VAR: 15001 = * (变量: 4014 5 WorkCoordIndex        1   No   No   
+VAR: 15001 = * (变量: 4014 5 WorkCoordXValue           No   No   
+VAR: 15001 = * (变量: 4014 5 SetAbsWorkCoord           No   No   
+VAR: 15001 = * (变量: 4014 5 WorkCoord             1   No   Yes  
+VAR: 15001 = * * *             WorkCoordIndex        1   No   No   
+VAR: 15001 = * * *             WorkCoordXValue           No   No   
+VAR: 15001 = * * *             SetAbsWorkCoord           No   No   
+VAR: 15001 = * * *             WorkCoord             1   No   Yes  
+VAR: 15002 = * (变量: 4014 5 WorkCoordIndex        1   No   No   
+VAR: 15002 = * (变量: 4014 5 WorkCoordYValue           No   No   
+VAR: 15002 = * (变量: 4014 5 SetAbsWorkCoord           No   No   
+VAR: 15002 = * (变量: 4014 5 WorkCoord             1   No   Yes  
+VAR: 15002 = * * *             WorkCoordIndex        1   No   No   
+VAR: 15002 = * * *             WorkCoordYValue           No   No   
+VAR: 15002 = * * *             SetAbsWorkCoord           No   No   
+VAR: 15003 = * (变量: 4014 5 WorkCoordIndex        1   No   No   
+VAR: 15003 = * (变量: 4014 5 WorkCoordZValue           No   No   
+VAR: 15003 = * (变量: 4014 5 SetAbsWorkCoord           No   No   
+VAR: 15003 = * (变量: 4014 5 WorkCoord             1   No   Yes  
+VAR: 15003 = * * *             WorkCoordIndex        1   No   No   
+VAR: 15003 = * * *             WorkCoordZValue           No   No   
+VAR: 15003 = * * *             SetAbsWorkCoord           No   No   
+VAR: 3000 = * * *              AlarmSignal             T No   No   
+VAR: 3000 = * * *              StopUnconditional         No   No   
+VAR: 3006 = * * *              MessageMacro          1 T No   No   
+VAR: 3006 = * * *              StopProgram               No   No   
+: * * *                        SubroutineSequence        No   No   
+A * (5 2)                      AAxisMotion           V   No   No   
+A * (G 10)                     WorkCoordAValue           No   No   
+A * (G 107)                    变量: 107118 = *
+A * (G 107)                    CylindricalDiameter   V   No   No   
+A * (G 50.1)                   MirrorACancel             No   No   
+A * (G 51.1)                   MirrorAValue              No   No   
+A * (G 52)                     WorkCoordAValue           No   No   
+A * (G 53) and not (0 1)       AAxisMachineMotion        No   No   
+A * (G 7.1)                    变量: 107118 = *
+A * (G 7.1)                    CylindricalDiameter   V   No   No   
+A * (G 92)                     WorkCoordAValue           No   No   
+A * * *                        AAxisMotion               No   No   
+B * (G 10)                     WorkCoordBValue           No   No   
+B * (G 107)                    变量: 107118 = *
+B * (G 107)                    CylindricalDiameter   V   No   No   
+B * (G 50.1)                   MirrorBCancel             No   No   
+B * (G 51.1)                   MirrorBValue              No   No   
+B * (G 52)                     WorkCoordBValue           No   No   
+B * (G 53) and not (0 1)       BAxisMachineMotion        No   No   
+B * (G 7.1)                    变量: 107118 = *
+B * (G 7.1)                    CylindricalDiameter   V   No   No   
+B * (G 92)                     WorkCoordBValue           No   No   
+B * * *                        变量: 4102 = *
+B * * *                        变量: 4302 = *
+B * * *                        BAxisMotion               No   No   
+BLANK * * *                    SetComponentVisibilit 0   No   No   
+C * (5 1)                      PolarYValue               No   No   
+C * (G 10)                     WorkCoordCValue           No   No   
+C * (G 107)                    变量: 107118 = *
+C * (G 107)                    CylindricalDiameter   V   No   No   
+C * (G 50.1)                   MirrorCCancel             No   No   
+C * (G 51.1)                   MirrorCValue              No   No   
+C * (G 52)                     WorkCoordCValue           No   No   
+C * (G 53) and not (0 1)       CAxisMachineMotion        No   No   
+C * (G 7.1)                    变量: 107118 = *
+C * (G 7.1)                    CylindricalDiameter   V   No   No   
+C * (G 92)                     WorkCoordCValue           No   No   
+C * (变量: 100544 1)         CAxisMotion           V   No   No   
+C * (变量: 100544 2)         CAxisMotion           V   No   No   
+C * (变量: 100544 3)         CAxisMotion           V   No   No   
+C * (变量: 100544 4)         CAxisMotion           V   No   No   
+C * (变量: 100544 5)         CAxisMotion           V   No   No   
+C * (变量: 100544 6)         CAxisMotion           V   No   No   
+C * (变量: 100544 7)         CAxisMotion           V   No   No   
+C * * *                        CAxisMotion               No   No   
+D * (G 45-48)                  CutterCompOffsetValue     No   No   
+D * * *                        变量: 4107 = *
+D * * *                        变量: 4307 = *
+D * * *                        ToolCutterComp            No   No   
+D * * *                        AutosetCutterCompV 2400   No   Yes  
+D * * *                        AutosetCutterComp 12000   No   Yes  
+DO * * *                       DoLoop                    No   No   
+DPRNT * * *                    FanucDprint               No   No   
+E * * *                        Unsupported               No   No   
+END * * *                      EndLoop                   No   No   
+F * * *                        变量: 4109 = *
+F * * *                        变量: 4309 = *
+F * * *                        FeedRate                  No   No   
+GOTO * * *                     GotoJumpForwardBackwa     No   No   
+H * (G 45-48)                  ToolLengthOffsetValue     No   No   
+H * (M 198)                    SubStartingSeq            No   No   
+H * (M 98)                     SubStartingSeq            No   No   
+H * * *                        变量: 4111 = *
+H * * *                        变量: 4311 = *
+H * * *                        GageOffsetDrivenPoint     No   No   
+H * * *                        SetGageOffsetVar        T No   Yes  
+H * * *                        SetGageOffsetVar        T No   Yes  
+I * (3 0)                      Tool3dXOffset             No   No   
+I * (7 2)                      CircleCenterX             No   No   
+I * (7 3)                      CircleCenterX             No   No   
+I * (G 12.2 13.2)              CycleMillPocketCorner     No   No   
+I * (G 68)                     IVector                   No   No   
+I * (G 68.2)                   RotationPlaneAngle3     T No   No   
+I * * *                        Unsupported               No   No   
+IF * * *                       IfCheck                   No   No   
+J * (3 0)                      Tool3dYOffset             No   No   
+J * (7 2)                      CircleCenterY             No   No   
+J * (7 3)                      CircleCenterY             No   No   
+J * (G 68)                     JVector                   No   No   
+J * (G 68.2)                   RotationPlaneAngle2     T No   No   
+J * * *                        Unsupported               No   No   
+K * (3 0)                      Tool3dZOffset             No   No   
+K * (7 2)                      CircleCenterZ             No   No   
+K * (7 3)                      CircleCenterZ             No   No   
+K * (7 6)                      NurbsKnot                 No   No   
+K * (G 6.2)                    NurbsKnot                 No   No   
+K * (G 68)                     KVector                   No   No   
+K * (G 68.2)                   RotationPlaneAngle1     T No   No   
+K * * *                        Unsupported               No   No   
+L * (7 2)                      HelicalAddFullLoops   V   No   No   
+L * (7 3)                      HelicalAddFullLoops   V   No   No   
+L * (G 10)                     NullMacro                 No   No   
+L * * *                        LoopCount                 No   No   
+N * * *                        变量: 4114 = *
+N * * *                        变量: 4314 = *
+N * * *                        Sequence                  No   No   
+O * * *                        变量: 4115 = *
+O * * *                        变量: 4315 = *
+O * * *                        SubroutineSequenceEnd     No   No   
+P * (2 0)                      CycleDwellTime            No   No   
+P * (7 6)                      NurbsOrder                No   No   
+P * (G 10)                     WorkCoordIndex            No   No   
+P * (G 10)                     TableIndex                No   No   
+P * (G 10)                     AutosetTableAxisVars    T No   Yes  
+P * (G 10) and (L 20) and (P 1 WorkCoordIndex            No   No   
+P * (G 10) and (L 20) and (P 1 TableSubRegisterValue 2   No   No   
+P * (G 10) and (L 20) and (P 1 TableIndex                No   No   
+P * (G 10) and (L 20) and (P 1 TableSubRegisterValue 1   No   Yes  
+P * (G 10) and (L 21)          WorkCoordIndex            No   No   
+P * (G 10) and (L 21)          TableSubRegisterValue 1   No   No   
+P * (G 10) and (L 21)          TableIndex                No   No   
+P * (G 10) and (P 0)           WorkCoordIndex            No   No   
+P * (G 10) and (P 0)           TableIndex                No   No   
+P * (G 10) and (P 0)           AutosetTableAxisVars    T No   Yes  
+P * (G 30)                     NullMacro                 No   No   
+P * (G 4)                      DwellTime                 No   No   
+P * (G 4)                      变量: 3001 = #3001 + $
+P * (G 5)                      IgnoreMacro               No   No   
+P * (G 5.1)                    IgnoreMacro               No   No   
+P * (G 54 )                    变量: 4014 = *
+P * (G 54 )                    WorkCoordIndex            No   No   
+P * (G 54 )                    TableSubRegisterValue 1   No   No   
+P * (G 54.1)                   变量: 4130 = *
+P * (G 54.1)                   变量: 4330 = *
+P * (G 54.1)                   WorkCoordIndex            No   No   
+P * (G 54.1)                   TableSubRegisterValue 2   No   No   
+P * (G 54.2)                   变量: 5500 = *
+P * (G 54.2)                   WorkCoordIndex            No   No   
+P * (G 54.2)                   TableSubRegisterValue 1   No   No   
+P * (G 54.2)                   DynamicWorkOffsets    1   No   No   
+P * (G 54.2) and (P 0)         ResetWorkCoordParms       No   No   
+P * (G 54.2) and (P 0)         WorkCoordIndex        0   No   No   
+P * (G 54.2) and (P 0)         TableSubRegisterValue 0   No   No   
+P * (G 54.2) and (P 0)         SetAbsWorkCoord       0   No   No   
+P * (G 54.2) and (P 0)         SecondaryWorkCoord      T No   No   
+P * (G 54.2) and (P 0)         CancelShiftOffsets        No   No   
+P * (G 54.2) and (P 0)         DynamicWorkOffsets    0   No   No   
+P * (G 54.2) and (P 0)         变量: 5500 = *
+P * (G 54.4)                   变量: 100544 = *
+P * (G 54.4)                   RotationPlaneXPoint   V   No   No   
+P * (G 54.4)                   RotationPlaneYPoint   V   No   No   
+P * (G 54.4)                   RotationPlaneZPoint   V   No   No   
+P * (G 54.4)                   RotationPlaneAngle1   0 T No   No   
+P * (G 54.4)                   RotationPlaneAngle2   0 T No   No   
+P * (G 54.4)                   RotationPlaneAngle3   V T No   No   
+P * (G 54.4)                   RotationPlane2            No   No   
+P * (G 54.4) and (P 0)         变量: 100544 = 0
+P * (G 6.2)                    NurbsOrder                No   No   
+P * (G 65 66 66.1)             SubroutineName            No   No   
+P * (M 198)                    SubroutineName            No   No   
+P * (M 98)                     SubroutineName            No   No   
+P * (M 99)                     变量: 100016 = *
+P * * *                        Unsupported               No   No   
+PCLOS * * *                    FanucPclose               No   No   
+POPEN * * *                    FanucPopen              T No   No   
+Q * (2 0)                      CycleStepValue            No   No   
+Q * (G 5)                      IgnoreMacro               No   No   
+Q * (G 5.1)                    IgnoreMacro               No   No   
+Q * (G 73 83)                  CycleStepValue            No   No   
+Q * (G 86 87 89)               CycleBoreShiftValue       No   No   
+Q * * *                        Unsupported               No   No   
+R * (2 0) and (0 0)            SetCycleRapidLevel      T No   No   
+R * (2 0) and (0 0)            CycleBoreShiftValue       No   No   
+R * (2 0) and (0 1)            SetCycleRapidLevel      T No   No   
+R * (2 0) and (0 1)            CycleBoreShiftValue       No   No   
+R * (7 2)                      CircleRadius              No   No   
+R * (7 3)                      CircleRadius              No   No   
+R * (7 6)                      NurbsWeight               No   No   
+R * (G 10)                     TableValues               No   No   
+R * (G 5)                      IgnoreMacro               No   No   
+R * (G 5.1)                    IgnoreMacro               No   No   
+R * (G 6.2)                    NurbsWeight               No   No   
+R * (G 68)                     RotationAngle             No   No   
+R * (G 68)                     RotationPlaneAngle1       No   No   
+R * * *                        Unsupported               No   No   
+S * * *                        变量: 4119 = *
+S * * *                        变量: 4319 = *
+S * * *                        ActiveSpindleSpeed        No   No   
+T * * *                        变量: 4120 = *
+T * * *                        变量: 4320 = *
+T * * *                        ToolCode                  No   No   
+U * (G 10)                     WorkCoordUValue           No   No   
+U * (G 52)                     WorkCoordUValue           No   No   
+U * (G 53) and not (0 1)       UAxisMachineMotion        No   No   
+U * (G 92)                     WorkCoordUValue           No   No   
+U * (M 6)                      IgnoreMacro               No   No   
+U * * *                        UAxisMotion               No   No   
+UNBLANK * * *                  SetComponentVisibilit 3   No   No   
+V * (G 10)                     WorkCoordVValue           No   No   
+V * (G 52)                     WorkCoordVValue           No   No   
+V * (G 53) and not (0 1)       VAxisMachineMotion        No   No   
+V * (G 92)                     WorkCoordVValue           No   No   
+V * * *                        VAxisMotion               No   No   
+W * (G 10)                     WorkCoordWValue           No   No   
+W * (G 52)                     WorkCoordWValue           No   No   
+W * (G 53) and not (0 1)       WAxisMachineMotion        No   No   
+W * (G 92)                     WorkCoordWValue           No   No   
+W * * *                        WAxisMotion               No   No   
+WHILE * * *                    WhileLoop                 No   No   
+X * (2 0) and (0 0) and (6 2)  SetCycleDepth           T No   No   
+X * (2 0) and (0 0) and (6 2)  SetMotionFlag             No   No   
+X * (2 0) and (0 1) and (6 2)  SetCycleDepth           T No   No   
+X * (2 0) and (0 1) and (6 2)  SetMotionFlag             No   No   
+X * (5 1)                      PolarXValue               No   No   
+X * (6 0) and (8 0)            SetPolarRadius            No   No   
+X * (6 1) and (8 0)            SetPolarAngle             No   No   
+X * (G 10)                     WorkCoordXValue           No   No   
+X * (G 4)                      DwellTime                 No   No   
+X * (G 50.1)                   MirrorXCancel             No   No   
+X * (G 51.1)                   MirrorXValue              No   No   
+X * (G 52)                     WorkCoordXValue           No   No   
+X * (G 53) and not (0 1)       XAxisMachineMotion        No   No   
+X * (G 68)                     RotateXValue              No   No   
+X * (G 68)                     RotationPlaneXPoint       No   No   
+X * (G 68.2)                   RotationPlaneXPoint       No   No   
+X * (G 92)                     WorkCoordXValue           No   No   
+X * * *                        XAxisMotion               No   No   
+Y * (2 0) and (0 0) and (6 1)  SetCycleDepth           T No   No   
+Y * (2 0) and (0 0) and (6 1)  SetMotionFlag             No   No   
+Y * (2 0) and (0 1) and (6 1)  SetCycleDepth           T No   No   
+Y * (2 0) and (0 1) and (6 1)  SetMotionFlag             No   No   
+Y * (6 0) and (8 0)            SetPolarAngle             No   No   
+Y * (6 2) and (8 0)            SetPolarRadius            No   No   
+Y * (G 10)                     WorkCoordYValue           No   No   
+Y * (G 50.1)                   MirrorYCancel             No   No   
+Y * (G 51.1)                   MirrorYValue              No   No   
+Y * (G 52)                     WorkCoordYValue           No   No   
+Y * (G 53) and not (0 1)       YAxisMachineMotion        No   No   
+Y * (G 68)                     RotateYValue              No   No   
+Y * (G 68)                     RotationPlaneYPoint       No   No   
+Y * (G 68.2)                   RotationPlaneYPoint       No   No   
+Y * (G 92)                     WorkCoordYValue           No   No   
+Y * * *                        YAxisMotion               No   No   
+Z * (2 0) and (0 0) and (6 0)  SetCycleDepth           T No   No   
+Z * (2 0) and (0 0) and (6 0)  SetMotionFlag             No   No   
+Z * (2 0) and (0 1) and (6 0)  SetCycleDepth           T No   No   
+Z * (2 0) and (0 1) and (6 0)  SetMotionFlag             No   No   
+Z * (5 1)                      PolarZValue               No   No   
+Z * (6 1) and (8 0)            SetPolarRadius            No   No   
+Z * (6 2) and (8 0)            SetPolarAngle             No   No   
+Z * (G 10)                     WorkCoordZValue           No   No   
+Z * (G 50.1)                   MirrorZCancel             No   No   
+Z * (G 51.1)                   MirrorZValue              No   No   
+Z * (G 52)                     WorkCoordZValue           No   No   
+Z * (G 53) and not (0 1)       ZAxisMachineMotion        No   No   
+Z * (G 68)                     RotateZValue              No   No   
+Z * (G 68)                     RotationPlaneZPoint       No   No   
+Z * (G 68.2)                   RotationPlaneZPoint       No   No   
+Z * (G 92)                     WorkCoordZValue           No   No   
+Z * * *                        ZAxisMotion               No   No   
+
+预备的, 不推荐, 并且废弃的宏
+----------------------------------------------
+下列宏已经鉴定作为预备的,不推荐或已废弃的.
+预备的:
+一个更好的方式和/或宏存在.或许在将来随着新的特征不能正常工作.
+废弃的:一个更好的方式和/或宏存在,不用.
+
+FanucRotationPlaneLocal2  交换             
+
+字描述
+-----------------
+字                                     描述
+----                           ------------
+G 7.1                          Cylindrical Interpolation
+G 7.1                          Cylindrical Interpolation
+G 7.1                          Cylindrical Interpolation
+G 7.1                          Cylindrical Interpolation
+G 0                            Rapid positioning
+G 1                            Linear interpolation
+G 2                            Circular/helical interpolation CW
+G 3                            Circular/helical interpolation CCW
+G 5                            High speed machining
+G 5.1                          Multibuffer
+G 6.2                          NURBS interpolation
+G 7.1                          Cylindrical Interpolation
+G 7.1                          Cylindrical Interpolation
+G 7.1                          Cylindrical Interpolation
+G 9                            Exact stop check
+G 12.1 112                     Polar interpolation on
+G 13.1 113                     Polar interpolation off
+G 15                           Polar coordinates command cancel
+G 16                           Polar coordinates command
+G 17                           XY plane select
+G 18                           ZX plane select
+G 19                           YZ plane select
+G 20                           Inch input
+G 21                           Metric input
+G 23                           Stored stroke check function off
+G 25 26                        Spindle speed fluctuation detection/ off
+G 31                           Probe
+G 40.1                         Normal direction control cancel mode
+G 43                           Tool length compensation positive 
+G 43.1                         Tool length compensation in tool axis direction (5-axis)
+G 43.4                         Tool tip/center point control
+G 44                           Tool length compensation negative 
+G 45                           Tool offset increase
+G 46                           Tool offset decrease
+G 47                           Tool offset double increase
+G 49                           Tool length compensation cancel / off
+G 48                           Tool offset double decrease
+G 49                           Tool length compensation cancel / off
+G 50                           Scaling cancel
+G 50.1                         Mirror cancel
+G 50.2                         Polygon turning cancel
+G 51.1                          Mirror
+G 53                           Machine coordinate system
+G 53.1                         Tool axis direction control
+G 61                           Exact stop mode
+G 62                           Automatic corner override mode
+G 63                           Tapping mode
+G 64                           Cutting mode
+G 65                           NC macro call
+G 66                           NC macro call continuous with motion
+G 66.1                         NC macro call continuous per block
+G 67                           NC macro call continuous cancel
+G 80.8                         Electronic gear box synchronization cancellation
+G 90                           Absolute command
+G 91                           Incremental command
+G 93                           Inverse time feed
+G 94                           Feed/min feed
+G 95                           Feed/rev feed
+G 96                           Constant surface speed (CSS)
+G 97                           Constant surface speed cancel
+G 107                          Cylindrical Interpolation
+G 107                          Cylindrical Interpolation
+G 107                          Cylindrical Interpolation
+G 107                          Cylindrical Interpolation
+G 107                          Cylindrical Interpolation
+G 107                          Cylindrical Interpolation
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 10                           Data input
+G 4                            Dwell
+G 12.2                         Circular pocket milling CW
+G 13.2                         Circular pocket milling CCW
+G 80                           Cycle cancel
+G 80                           Cycle cancel
+G 28                           Reference point return
+G 41                           Cutter compensation left/3D tool compensation on
+G 41                           Cutter compensation left/3D tool compensation on
+G 41                           Cutter compensation left/3D tool compensation on
+G 30                           Reference point return
+G 30                           Reference point return
+G 30                           Reference point return
+G 30                           Reference point return
+G 40                           Cutter/3D tool compensation cancel
+G 69                           Coordinate system rotation cancel
+G 68                           Coordinate system rotation / 3D Coordinate system rotation
+G 68                           Coordinate system rotation / 3D Coordinate system rotation
+G 68                           Coordinate system rotation / 3D Coordinate system rotation
+G 55-59                        Work offset coordinate system 1-6 selection
+G 55-59                        Work offset coordinate system 1-6 selection
+G 30                           Reference point return
+G 54                           Additional work offset coordinate system 
+G 41                           Cutter compensation left/3D tool compensation on
+G 54.1                         Additional work offset coordinate system
+G 54                           Additional work offset coordinate system 
+G 42                           Cutter compensation right
+G 52                           Local coordinate system
+G 54                           Additional work offset coordinate system 
+G 54.1                         Additional work offset coordinate system
+G 54.2                         Dynamic work offset coordinate system 
+G 68                           Coordinate system rotation / 3D Coordinate system rotation
+G 68.2                         Coordinate system rotation / 3D Coordinate system rotation
+G 69                           Coordinate system rotation cancel
+G 73                           Drilling cycle, deep
+G 74                           Tapping cycle
+G 76                           Boring cycle
+G 80                           Cycle cancel
+G 81                           Drilling cycle
+G 82                           Drilling cycle, face
+G 83                           Drilling cycle, deep
+G 84                           Tapping cycle
+G 84.2                         Tapping cycle, rigid
+G 84.3                         Tapping cycle, reverse rigid
+G 85                           Boring cycle
+G 86                           Boring cycle
+G 87                           Boring cycle, back bore
+G 88                           Boring cycle, orient spindle
+G 89                           Boring cycle, drag
+G 92                           Position set
+G 98                           Cycle return to initial level
+G 99                           Cycle return to R level
+G 107                          Cylindrical Interpolation
+M 0                            Program stop
+M 1                            Optional program stop
+M 2                            Program end
+M 3                            Spindle on CW
+M 4                            Spindle on CCW
+M 5                            Spindle off
+M 6                            Tool change
+M 7                            Coolant mist
+M 8                            Coolant flood
+M 9                            Coolant off
+M 10 11                        Rotary axis clamp on/off
+M 19                           Spindle off, orient
+M 30                           Program end, rewind
+M 98                           Subroutine call
+M 98                           Subroutine call
+M 98                           Subroutine call
+M 99                           Subroutine/NC macro return
+M 99                           Subroutine/NC macro return
+M 198                          Subroutine call 
+M 198                          Subroutine call 
+M 198                          Subroutine call 
+BLANK *                        Set component visibility: blank
+N *                            Sequence number
+O *                            Subroutine Sequence number
+UNBLANK *                      Set component visibility: both
+
+
+---------------------------------------------------------------------
+机床的运动: D:\BaiduNetdiskDownload\5轴vircut副本 - 副本 (2)\yyy.mch
+
+NAME                           TYPE      AXIS SUBSYSTEM       TOOL ANGLES          OFFSETS
+
+Base                           BASE                                (0 0 0)         (0 0 0)
+  Stock                        STOCK                               (0 0 0)         (0 0 0)
+  Z                            Z LINEAR  Z    1                    (0 0 0)         (0 0 0)
+  Y                            Y LINEAR  Y    1                    (0 0 0)         (0 0 0)
+    X                          X LINEAR  X    1                    (0 0 0)         (0 0 0)
+      A                        A ROTARY  X    1                    (0 0 0)         (0 0 0)
+        C                      C ROTARY  Z    1                    (0 0 0)         (0 0 0)
+          Tool                 TOOL                                (0 0 0)         (0 0 155)
+          B                    B ROTARY  Y    1                    (0 0 0)         (0 0 0)
+
+
+NOTE: The AXIS field represent 3 fields.  Reverse direction (-), Axis, and Disable Auto Direction (*).
+
+
+
+---------------------------------------------------------------------
+机床: D:\BaiduNetdiskDownload\5轴vircut副本 - 副本 (2)\yyy.mch
+
+Base                           BASE         (0 0 0)         (0 0 0)
+  Attach                       ATTACH       (0 0 0)         (0 0 0)
+    Fixture                    FIXTURE      (0 0 0)         (0 0 0)
+      Stock                    STOCK        (0 0 0)         (0 0 0)
+        Design                 DESIGN       (0 0 0)         (0 0 0)
+      Z                        Z LINEAR     (0 0 0)         (0 0 0)
+    Y                          Y LINEAR     (0 0 0)         (0 0 0)
+      X                        X LINEAR     (0 0 0)         (0 0 0)
+        A                      A ROTARY     (0 0 0)         (0 0 0)
+          C                    C ROTARY     (0 0 0)         (0 0 0)
+            Spindle            SPINDLE      (0 0 0)         (0 0 0)
+            Tool               TOOL         (0 0 0)         (0 0 155)
+            B                  B ROTARY     (0 0 0)         (0 0 0)
+
+

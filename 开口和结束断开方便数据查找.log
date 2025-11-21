@@ -1,0 +1,45 @@
+﻿INFO-
+INFO-		Unigraphics Version NX V12.0 to AutoCAD 2004
+INFO-		
+INFO-
+INFO-		Running UGTODWG Translator .....
+INFO-
+INFO-		Start of Translation: Sat Oct 11 09:37:36 2025
+INFO-
+STATUS-		Converting C:\Users\ADMINI~1\AppData\Local\Temp\Admi9F64924Fwi46.prt
+STATUS-
+----------------------------------------------------------------------------
+SUMMARY-                     Warnings
+----------------------------------------------------------------------------
+1. Font file <txt.shx> not found.
+   For text translation improvement, set environment variable DXFDWG_FONTS_DIR to directory contaning font files
+   OR place this font file at location pointed to by DXFDWG_DIR.
+-------------------------------End------------------------------------------
+
+SUMMARY-
+SUMMARY-	Summary of Unigraphics Input Entities
+SUMMARY-	For Unigraphics File: C:\Users\ADMINI~1\AppData\Local\Temp\Admi9F64924Fwi46.prt
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-	Entity Type					Count
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-	Line .....................................:	8
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-	Total ....................................:	8
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-
+STATUS-
+INFO-
+INFO-		Writing File: D:\BaiduNetdiskDownload\5轴vircut副本 - 副本 (2)\开口和结束断开方便数据查找.dwg
+SUMMARY-	Summary of AutoCAD Output Entities
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-	Entity Type					Count
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-	Line .....................................:	8
+SUMMARY-	Layout ...................................:	6
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-	Total ....................................:	14
+SUMMARY-	------------------------------------------------------------------
+SUMMARY-
+INFO-
+INFO-		End of Translation: Sat Oct 11 09:37:39 2025
+INFO-		Translation CPU time: 0 m, 3 sINFO-

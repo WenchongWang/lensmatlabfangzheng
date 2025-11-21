@@ -1,0 +1,1388 @@
+<?xml version="1.0"?>
+<VcProject Version="9.0" Unit="millimeter" ProductName="Vericut" UseLicenseMachSim="yes">
+  <Information>
+    <InfoUserName>Administrator</InfoUserName>
+    <InfoDateTime>Thu May 29 08:31:05 2025</InfoDateTime>
+    <InfoVericutVersion>9.0.1</InfoVericutVersion>
+    <InfoBuildDate>March 02, 2020 </InfoBuildDate>
+    <InfoLibraryDate>03/02/20</InfoLibraryDate>
+    <InfoCustomerName>LND-7330757468@CS</InfoCustomerName>
+    <InfoCustomerID>023715</InfoCustomerID>
+    <InfoServerID>001</InfoServerID>
+    <InfoHostID>a835892c71d8</InfoHostID>
+  </Information>
+  <Log>vericut.log</Log>
+  <Display Resolution="auto"/>
+  <Export Process="features">
+    <Output Type="IGES" Format="binary" Color="green" ACISSolid="off" Axes="stock" Unit="inch" ReduceSw2="on" ReduceTol2="0.1" OffsetSw="off" OffsetTol="0" Stitching="off" ModelType="vericut_model"/>
+    <File></File>
+    <Stock></Stock>
+    <Grid Count="1" Angle="30" Tol="0.05" ByColor="off" Scallop="off" Preview="on"
+     Plane="33" Cone="33" Cylinder="33" Sphere="33" Torus="33"
+     TorusSweep="33" Ellipse="33"/>
+    <Slice Direction="X" Count="100" Angle="30" Tol="0.005"/>
+  </Export>
+  <STLOutput Type="STL" Format="binary" Axes="active" Unit="millimeter">
+    <File></File>
+    <Stock></Stock>
+  </STLOutput>
+  <Color Hues="85" Wrap="on" Method="next">
+    <Hue R="255" G="0" B="0">Red</Hue>
+    <Hue R="147" G="112" B="219">Medium Purple</Hue>
+    <Hue R="255" G="222" B="173">Navajo White</Hue>
+    <Hue R="160" G="82" B="45">Sienna</Hue>
+    <Hue R="105" G="105" B="105">Dim Gray</Hue>
+    <Hue R="255" G="215" B="0">Gold</Hue>
+    <Hue R="32" G="178" B="170">Light Sea Green</Hue>
+    <Hue R="70" G="70" B="70">Custom Gray</Hue>
+    <Hue R="255" G="255" B="255">White</Hue>
+    <Hue R="238" G="130" B="238">Violet</Hue>
+    <Hue R="208" G="32" B="144">Violet Red</Hue>
+    <Hue R="216" G="191" B="216">Thistle</Hue>
+    <Hue R="0" G="255" B="255">Cyan</Hue>
+    <Hue R="0" G="255" B="0">Green</Hue>
+    <Hue R="0" G="0" B="255">Blue</Hue>
+    <Hue R="184" G="134" B="11">Dark Goldenrod</Hue>
+    <Hue R="255" G="0" B="255">Magenta</Hue>
+    <Hue R="255" G="228" B="181">Moccasin</Hue>
+    <Hue R="218" G="165" B="32">Goldenrod</Hue>
+    <Hue R="127" G="255" B="212">Aquamarine</Hue>
+    <Hue R="240" G="230" B="140">Khaki</Hue>
+    <Hue R="0" G="255" B="127">Spring Green</Hue>
+    <Hue R="0" G="206" B="209">Dark Turquoise</Hue>
+    <Hue R="72" G="61" B="139">Dark Slate Blue</Hue>
+    <Hue R="124" G="252" B="0">Lawn Green</Hue>
+    <Hue R="0" G="250" B="154">Medium Spring Green</Hue>
+    <Hue R="255" G="160" B="122">Light Salmon</Hue>
+    <Hue R="30" G="144" B="255">Dodger Blue</Hue>
+    <Hue R="148" G="0" B="211">Dark Violet</Hue>
+    <Hue R="0" G="206" B="209">Dark Turquoise</Hue>
+    <Hue R="160" G="32" B="240">Purple</Hue>
+    <Hue R="173" G="255" B="47">Green Yellow</Hue>
+    <Hue R="0" G="0" B="205">Medium Blue</Hue>
+    <Hue R="218" G="165" B="32">Goldenrod</Hue>
+    <Hue R="255" G="99" B="71">Tomato</Hue>
+    <Hue R="138" G="43" B="226">Blue Violet</Hue>
+    <Hue R="210" G="105" B="30">Chocolate</Hue>
+    <Hue R="199" G="21" B="133">Medium Violet Red</Hue>
+    <Hue R="208" G="32" B="144">Violet Red</Hue>
+    <Hue R="184" G="134" B="11">Dark Goldenrod</Hue>
+    <Hue R="64" G="224" B="208">Turquoise</Hue>
+    <Hue R="65" G="105" B="225">Royal Blue</Hue>
+    <Hue R="154" G="205" B="50">Yellow Green</Hue>
+    <Hue R="50" G="205" B="50">Lime Green</Hue>
+    <Hue R="153" G="50" B="204">Dark Orchid</Hue>
+    <Hue R="255" G="105" B="180">Hot Pink</Hue>
+    <Hue R="244" G="164" B="96">Sandy Brown</Hue>
+    <Hue R="32" G="178" B="170">Light Sea Green</Hue>
+    <Hue R="178" G="34" B="34">Firebrick</Hue>
+    <Hue R="132" G="112" B="255">Light Slate Blue</Hue>
+    <Hue R="255" G="255" B="0">AutoDiff_G1</Hue>
+    <Hue R="255" G="205" B="0">AutoDiff_G2</Hue>
+    <Hue R="255" G="155" B="0">AutoDiff_G3</Hue>
+    <Hue R="205" G="105" B="0">AutoDiff_G4</Hue>
+    <Hue R="105" G="0" B="0">AutoDiff_G5</Hue>
+    <Hue R="0" G="255" B="0">AutoDiff_E1</Hue>
+    <Hue R="0" G="180" B="0">AutoDiff_E2</Hue>
+    <Hue R="0" G="130" B="100">AutoDiff_E3</Hue>
+    <Hue R="0" G="130" B="175">AutoDiff_E4</Hue>
+    <Hue R="0" G="25" B="175">AutoDiff_E5</Hue>
+    <Hue R="75" G="75" B="75">Machine_1</Hue>
+    <Hue R="150" G="150" B="150">Machine_2</Hue>
+    <Hue R="200" G="200" B="200">Machine_3</Hue>
+    <Hue R="0" G="0" B="100">Machine_4</Hue>
+    <Hue R="0" G="0" B="150">Machine_5</Hue>
+    <Hue R="0" G="0" B="200">Machine_6</Hue>
+    <Hue R="100" G="0" B="150">Machine_7</Hue>
+    <Hue R="100" G="0" B="175">Machine_8</Hue>
+    <Hue R="150" G="0" B="205">Machine_9</Hue>
+    <Hue R="150" G="0" B="155">Machine_10</Hue>
+    <Hue R="245" G="222" B="179">Machine_11</Hue>
+    <Hue R="222" G="184" B="135">Machine_12</Hue>
+    <Hue R="244" G="164" B="96">Machine_13</Hue>
+    <Hue R="189" G="183" B="107">Machine_14</Hue>
+    <Hue R="75" G="105" B="125">Machine_15</Hue>
+    <Hue R="25" G="55" B="75">Machine_16</Hue>
+    <Hue R="25" G="30" B="50">Machine_17</Hue>
+    <Hue R="255" G="165" B="0">Machine_18</Hue>
+    <Hue R="255" G="255" B="255">Machine_19</Hue>
+    <Hue R="0" G="0" B="0">Machine_20</Hue>
+    <Hue R="135" G="206" B="250">Machine_21</Hue>
+    <Hue R="0" G="81" B="129">Machine_22</Hue>
+    <Hue R="230" G="228" B="229">Machine_23</Hue>
+    <Hue R="254" G="110" B="26">Machine_24</Hue>
+    <Hue R="31" G="31" B="31">Machine_25</Hue>
+    <Hue R="255" G="228" B="181">Moccasin</Hue>
+    <Hue R="255" G="182" B="193">Light Pink</Hue>
+    <Hue R="255" G="218" B="185">Peach Puff</Hue>
+    <Hue R="210" G="180" B="140">Tan</Hue>
+    <Hue R="238" G="232" B="170">Pale Goldenrod</Hue>
+    <Hue R="245" G="222" B="179">Wheat</Hue>
+    <Hue R="95" G="158" B="160">Cadet Blue</Hue>
+    <Hue R="255" G="192" B="203">Pink</Hue>
+    <Hue R="175" G="238" B="238">Pale Turquoise</Hue>
+    <Hue R="85" G="107" B="47">Dark Olive Green</Hue>
+    <Hue R="255" G="228" B="196">Bisque</Hue>
+    <Hue R="173" G="216" B="230">Light Blue</Hue>
+    <Hue R="176" G="224" B="230">Powder Blue</Hue>
+    <Hue R="255" G="250" B="205">Lemon Chiffon</Hue>
+    <Hue R="255" G="235" B="205">Blanched Almond</Hue>
+    <Hue R="188" G="143" B="143">Rosy Brown</Hue>
+    <Hue R="143" G="188" B="143">Dark Sea Green</Hue>
+    <Hue R="255" G="239" B="213">Papaya Whip</Hue>
+    <Hue R="250" G="250" B="210">Light Goldenrod Yellow</Hue>
+    <Hue R="255" G="248" B="220">Cornsilk</Hue>
+    <Hue R="250" G="235" B="215">Antique White</Hue>
+    <Hue R="119" G="136" B="153">Light Slate Gray</Hue>
+    <Hue R="112" G="128" B="144">Slate Gray</Hue>
+    <Hue R="47" G="79" B="79">Dark Slate Gray</Hue>
+    <Hue R="255" G="255" B="224">Light Yellow</Hue>
+    <Hue R="224" G="255" B="255">Light Cyan</Hue>
+    <Hue R="216" G="191" B="216">Thistle</Hue>
+    <Hue R="253" G="245" B="230">Old Lace</Hue>
+    <Hue R="230" G="230" B="250">Lavender</Hue>
+    <Hue R="250" G="240" B="230">Linen</Hue>
+    <Hue R="255" G="245" B="238">Seashell</Hue>
+    <Hue R="255" G="240" B="245">Lavender Blush</Hue>
+    <Hue R="240" G="248" B="255">Alice Blue</Hue>
+    <Hue R="240" G="255" B="255">Azure</Hue>
+    <Hue R="240" G="255" B="240">Honeydew</Hue>
+    <Hue R="255" G="255" B="240">Ivory</Hue>
+    <Hue R="255" G="250" B="240">Floral White</Hue>
+    <Hue R="245" G="255" B="250">Mint Cream</Hue>
+    <Hue R="248" G="248" B="255">Ghost White</Hue>
+    <Hue R="211" G="211" B="211">Light Gray</Hue>
+    <Hue R="192" G="192" B="192">Gray</Hue>
+    <Hue R="220" G="220" B="220">Gainsboro</Hue>
+    <Hue R="0" G="0" B="192">Background Blue</Hue>
+    <Error Hue="0"/>
+    <Reset Hue="5"/>
+    <Background Color="14737632"  Color2="10079487"/>
+    <CourseEdge XRGB="0x00000000"/>
+    <DrawingColor XRGB="0x00FF00FF"/>
+    <TowEdge XRGB="0x00C0C0C0"/>
+    <CenterpathNormal XRGB="0x00FF00FF"/>
+    <Cut Sequence="1" Hue="1"/>
+    <Cut Sequence="2" Hue="9"/>
+    <Cut Sequence="3" Hue="10"/>
+    <Cut Sequence="4" Hue="28"/>
+    <Cut Sequence="5" Hue="6"/>
+    <Cut Sequence="6" Hue="41"/>
+    <Cut Sequence="7" Hue="27"/>
+    <Cut Sequence="8" Hue="23"/>
+    <Cut Sequence="9" Hue="40"/>
+    <Cut Sequence="10" Hue="49"/>
+    <Cut Sequence="11" Hue="31"/>
+    <Cut Sequence="12" Hue="43"/>
+    <Cut Sequence="13" Hue="20"/>
+    <Cut Sequence="14" Hue="39"/>
+    <Cut Sequence="15" Hue="42"/>
+    <Cut Sequence="16" Hue="14"/>
+    <Cut Sequence="17" Hue="45"/>
+    <Cut Sequence="18" Hue="46"/>
+    <Cut Sequence="19" Hue="47"/>
+    <Cut Sequence="20" Hue="36"/>
+    <Feed Value="0" Hue="50"/>
+    <Feed Value="100" Hue="51"/>
+    <Feed Value="200" Hue="52"/>
+    <Feed Value="300" Hue="53"/>
+    <Feed Value="400" Hue="54"/>
+    <Feed Value="500" Hue="55"/>
+    <Feed Value="600" Hue="56"/>
+    <Feed Value="700" Hue="57"/>
+    <Feed Value="800" Hue="58"/>
+    <Feed Value="900" Hue="59"/>
+    <Feed Value="1000" Hue="50"/>
+    <Feed Value="1500" Hue="51"/>
+    <Feed Value="2000" Hue="52"/>
+    <Feed Value="2500" Hue="53"/>
+    <Feed Value="3000" Hue="54"/>
+    <Feed Value="3500" Hue="55"/>
+    <Feed Value="4000" Hue="56"/>
+    <Feed Value="4500" Hue="57"/>
+    <Feed Value="5000" Hue="58"/>
+    <Feed Value="5500" Hue="59"/>
+    <Feed Value="6000" Hue="50"/>
+    <Feed Value="6500" Hue="51"/>
+    <Feed Value="7000" Hue="52"/>
+    <Feed Value="7500" Hue="53"/>
+    <Feed Value="8000" Hue="54"/>
+    <Feed Value="8500" Hue="55"/>
+    <Feed Value="9000" Hue="56"/>
+    <Feed Value="9500" Hue="57"/>
+    <Feed Value="10000" Hue="58"/>
+    <Feed Value="10500" Hue="59"/>
+    <Back R="0" G="0" B="128">Navy</Back>
+    <Fore R="0" G="255" B="255">Cyan</Fore>
+  </Color>
+  <Report Auto="off" View="off" Format="html">
+    <File></File>
+  </Report>
+  <Record Type="VERICUT">
+    <Snap Error="off" Change="off" Cuts="off" Count="100" End="off"/>
+    <Append Delay="1">off</Append>
+    <Insert Delay="1"/>
+    <Animation>forward</Animation>
+    <AVI Left="0" Top="0" Width="0" Height="0" Rate="0"/>
+  </Record>
+  <Playback Speed="100" Delay="0" Error="off" Change="off"
+   Events="off" Count="1" End="on" Stop="on" Loop="off">
+    <File>initm</File>
+    <File></File>
+  </Playback>
+  <Picture Type="JPEG" Style="palette" Shading="color"
+   Orientation="portrait" Result="on" Render="off">
+    <File>vericut</File>
+    <Script Margin="off" Left="0" Right="0" Top="0" Bottom="0"
+     Size="letter" Annotate="off"></Script>
+    <Render Size="off" Width="640" Height="480"
+     Shadow="on" Angle="15" Location="2"/>
+  </Picture>
+  <AutoSave>
+    <IP Change="off" Cuts="off" Count="1000" DoText="off" End="off" When="each" Error="off" Maximum="off" Value="1" Type="0">
+      <Save>autosav.ip</Save>
+      <Oops>autoerr.ip</Oops>
+      <Text></Text>
+    </IP>
+    <VcSolid Change="off" Cuts="off" Count="0" DoText="off" End="off" When="each" Error="off" Maximum="off" Value="1" Type="0">
+      <Save></Save>
+      <Oops></Oops>
+      <Text></Text>
+    </VcSolid>
+    <Picture Change="off" Cuts="off" Count="1000" DoText="off" End="off" When="each" Error="off" Maximum="off" Value="1" Type="0">
+      <Save>autosav</Save>
+      <Oops>autoerr</Oops>
+      <Text></Text>
+    </Picture>
+  </AutoSave>
+  <Views CutStockQuality="best" AutoCutStockQuality="on" NonCutStockQuality="best" AutoNonCutStockQuality="on">
+  </Views>
+  <Graphs Tool="off" Cut="off" Interval="20"/>
+  <Start Type="start" Line="1" Tool="" Index="0">
+    <File></File>
+    <Text></Text>
+  </Start>
+  <Breakpoints>
+    <Breakpoint Type="each setup" Enabled="1" Count="-1" Text="" Index="-1" Value="" />
+    <Breakpoint Type="errors" Enabled="0" Count="1" Text="" Index="-1" Value="" />
+    <Breakpoint Type="warnings" Enabled="0" Count="1" Text="" Index="-1" Value="" />
+  </Breakpoints>
+  <Cycles>
+    <Line></Line>
+    <Line>$$ ACL.</Line>
+    <Line></Line>
+    <Line>CYCLE/DRILL,#fedto,IPM,#fedupm,#rapto</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/REAM,#fedto,IPM,#fedupm,#rapto</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/FACE,#fedto,IPM,#fedupm,#rapto</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/TAP,#fedto,IPM,#fedupm,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/BORE,#fedto,IPM,#fedupm,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/MILL,#fedto,IPM,#fedupm,#rapto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/CSINK,#fedto,#,IPM,#fedupm,#rapto</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/CSINK,#cskdia,IPM,#fedupm,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/CSINK,#cskdia,RAPTO,#rapto,RTRCTO,#rtrcto,TLANGL,#tlangl, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/DEEP,#fedlist,IPM,#fedupm,#rapto,#steprap</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/DEEP,#fedto,INCR,#step,IPM,#fedupm,#rapto,#steprap</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line>CYCLE/THRU,#fedlist,IPM,#fedupm,#rapto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:ACL</Line>
+    <Line></Line>
+    <Line>$$ VERICUT, CADRA and CV (Generic).</Line>
+    <Line></Line>
+    <Line>CYCLE/DRILL,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/FACE,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/FACE,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/FACE,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/TAP,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,DRAG,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,DRAG,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,ORIENT,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/BORE,ORIENT,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/MILL,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/MILL,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/MILL,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DEEP,#fedto,#fedupm,IPM,#rapto,#step</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#fedto,STEP,#step</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#fedto,STEP,#step,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/THRU,RAPTO,#rapto,FEDTO,#fedto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line>CYCLE/THRU,RAPTO,#rapto,FEDTO,#fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:VERICUT,CADRA,CV</Line>
+    <Line></Line>
+    <Line>$$ Pro/Manufacturing</Line>
+    <Line></Line>
+    <Line>CYCLE/DRILL,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DRILL,DEPTH,#fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DRILL,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DRILL,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,#fedto,#fedupm,IPM,#rapto,#step</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,DEPTH,#fedlist,IPM,#fedupm</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,DEPTH,#fedlist,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,DEPTH,#fedlist,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,DEPTH,#fedto,STEP,#step,IPM,#fedupm</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,DEPTH,#fedto,STEP,#step,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/DEEP,DEPTH,#fedto,STEP,#step,IPM,#fedupm,CLEAR,#rapto, $</Line>
+    <Line>RETURN,#rtrcto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BRKCHP,DEPTH,#fedlist,IPM,#fedupm</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BRKCHP,DEPTH,#fedlist,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BRKCHP,DEPTH,#fedlist,IPM,#fedupm,CLEAR,#rapto, $</Line>
+    <Line>RETURN,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BRKCHP,DEPTH,#fedto,STEP,#step,IPM,#fedupm</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BRKCHP,DEPTH,#fedto,STEP,#step,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BRKCHP,DEPTH,#fedto,STEP,#step,IPM,#fedupm,CLEAR,#rapto, $</Line>
+    <Line>RETURN,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/THRU,DEPTH,#fedlist,IPM,#fedupm</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/THRU,DEPTH,#fedlist,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/THRU,DEPTH,#fedlist,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/FACE,DEPTH,#fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/FACE,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/FACE,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BORE,DEPTH,#fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BORE,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/BORE,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/CSINK,DIAMET,#cskdia,TLANGL,#tlangl,IPM,#fedupm</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/CSINK,DIAMET,#cskdia,TLANGL,#tlangl,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/CSINK,DIAMET,#cskdia,TLANGL,#tlangl,IPM,#fedupm,CLEAR,#rapto, $</Line>
+    <Line>RETURN,#rtrcto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/REAM,DEPTH,#fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/REAM,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/REAM,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/TAP,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/TAP,DEPTH,#fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/TAP,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line>CYCLE/TAP,DEPTH,#fedto,IPM,#fedupm,CLEAR,#rapto,RETURN,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:PTC</Line>
+    <Line></Line>
+    <Line>$$ UniGraphics (CLS).</Line>
+    <Line></Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#-fedto,A,A,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,A,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DWELL,REV,#,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,CSINK,CSKDIA,#cskdia,TLANGL,#tlangl, $</Line>
+    <Line>A,#,RAPTO,#rapto,A,A</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,CSINK,CSKDIA,#cskdia,TLANGL,#tlangl, $</Line>
+    <Line>A,#,RAPTO,#rapto,A,A,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,CSINK,CSKDIA,#cskdia,TLANGL,#tlangl,HOLDIA,#holdia, $</Line>
+    <Line>A,#,RAPTO,#rapto,RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,CSINK,CSKDIA,#cskdia,TLANGL,#tlangl,HOLDIA,#holdia, $</Line>
+    <Line>A,#,RAPTO,#rapto,RTRCTO,#rtrcto,IPM,#fedupm,A</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm,A</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,RAPTO,#rapto,FEDTO,#-fedto,A,A, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,#,RAPTO,#rapto,FEDTO,#-fedto, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,#,RAPTO,#rapto,FEDTO,#-fedto,A,A, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,#,#,RAPTO,#rapto,FEDTO,#-fedto,A,A</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,#,#,RAPTO,#rapto,FEDTO,#-fedto,A,A, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,RAPTO,#rapto,FEDTO,#-fedto, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,#,RAPTO,#rapto,FEDTO,#-fedto, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,DEEP,STEP,#step,A,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm,A</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,BRKCHP,STEP,#step,RAPTO,#rapto,FEDTO,#-fedto, $</Line>
+    <Line>A,A,IPM,#fedupm</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,BRKCHP,STEP,#step,A,#,RAPTO,#rapto,FEDTO,#-fedto, $</Line>
+    <Line>A,A,IPM,#fedupm</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/DRILL,BRKCHP,STEP,#step,A,#,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm,A</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#-fedto,A,#,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#-fedto,A,#,A,A,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#-fedto,A,#,RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,CCLW,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,CCLW,RAPTO,#rapto,FEDTO,#-fedto,A,#,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,CCLW,RAPTO,#rapto,FEDTO,#-fedto,A,#,A,A,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,CCLW,RAPTO,#rapto,FEDTO,#-fedto,A,#,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/TAP,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,RAPTO,#rapto,FEDTO,#-fedto,A,A,IPM,#fedupm</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,A,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DRAG,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DRAG,RAPTO,#rapto,FEDTO,#-fedto,A,A,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DRAG,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,A, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,DRAG,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto, $</Line>
+    <Line>IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,NODRAG,RAPTO,#rapto,FEDTO,#-fedto,A,A,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,NODRAG,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,NODRAG,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,BACK,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,MANUAL,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,IPM,#fedupm</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,MANUAL,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>IPM,#fedupm,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line>CYCLE/BORE,MANUAL,DWELL,#,RAPTO,#rapto,FEDTO,#-fedto,A,#, $</Line>
+    <Line>RTRCTO,#rtrcto,IPM,#fedupm,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:UG</Line>
+    <Line></Line>
+    <Line>$$ CATIA.</Line>
+    <Line></Line>
+    <Line>CYCLE/CSINK,#fedto,#rapto</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/CSINK,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/DRILL,#fedto,#rapto</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/DRILL,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/TAP,#fedto,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/TAP,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/BORE,#fedto,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/BORE,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/REAM,#fedto,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/REAM,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/DEEPHL,#fedto,#rapto,#step,#,#</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/DEEPHL,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A,#step,#,#</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/BREAKCHP,#fedto,#rapto,#step,#,#</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line>CYCLE/BREAKCHP,#fedto,#rapto,#,#,#rtrcto,#fedupm,#,A,#step,#,#</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:CATIA</Line>
+    <Line></Line>
+    <Line>$$ NCL (PostWorks and GEN4AX).</Line>
+    <Line></Line>
+    <Line>CYCLE/AUTO,ON</Line>
+    <Line>MODALS:cycle_op=off</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/AUTO,OFF</Line>
+    <Line>MODALS:cycle_op=off</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/OPTION</Line>
+    <Line>MODALS:cycle_op=off</Line>
+    <Line>USEWITH:NCL,POSTWORKS,GEN4AX</Line>
+    <Line>CYCLE/BORE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE7,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE7,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE7,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE7,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE7,FEDTO,#fedto,STEP,#step,#,A,#,#,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE8,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE8,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE8,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE8,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE8,FEDTO,#fedto,STEP,#step,#,A,#,#,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE9,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE9,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE9,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE9,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE9,FEDTO,#fedto,A,#,#,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,STEP,#step</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,STEP,#step,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step, $</Line>
+    <Line>RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DEEP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step,#, $</Line>
+    <Line>RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DRILL,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DRILL,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DRILL,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DRILL,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DRILL,FEDTO,#cskdia,#tlangl,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/DRILL,FEDTO,#cskdia,#tlangl,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/FACE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/FACE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/FACE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/FACE,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/FACE,FEDTO,#cskdia,#tlangl,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/FACE,FEDTO,#cskdia,#tlangl,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/MILL,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/MILL,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/REAM,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/REAM,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/REAM,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/REAM,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,#</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,A,#,#</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/SHIFT,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,#,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/TAP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/TAP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/TAP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/TAP,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,STEP,#step</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step,#</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,STEP,#step</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,STEP,#step,#</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,A,#,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step, $</Line>
+    <Line>RTRCTO,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/THRU,FEDTO,#fedto,IPM,#fedupm,RAPTO,#rapto,STEP,#step,#, $</Line>
+    <Line>RTRCTO,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,POSTWORKS</Line>
+    <Line>CYCLE/BORE,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/BORE8,#fedto,#,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/BORE9,#fedto,#,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/CUTANG,#cskdia,#tlangl,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/CUTANG,#cskdia,#tlangl,#,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/DEEP,#fedto,#step,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/DEEP,#fedto,#step,#,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/DEEP,#fedto,#step,#,#,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/DRILL,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/FACE,#fedto,#,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/REAM,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/TAP,#fedto,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/THRU,#fedto,#step,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/THRU,#fedto,#step,#,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/THRU,#fedto,#step,A,#,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line>CYCLE/THRU,#fedto,#step,#,A,#,#fedupm,IPM,#rapto</Line>
+    <Line>MODALS:deep_retract=off,thru_mode=on</Line>
+    <Line>USEWITH:NCL,GEN4AX</Line>
+    <Line></Line>
+    <Line>$$ Converted APT (note that &quot;fedto&quot;s are negative).</Line>
+    <Line></Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DRILL,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/FACE,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/FACE,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,STEP,#step</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,STEP,#step,A</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,STEP,#step,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,STEP,#step,A,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,STEP,#step,STEPRAP,#steprap</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/DEEP,RAPTO,#rapto,FEDTO,#-fedto,STEP,#step,STEPRAP,#steprap, $</Line>
+    <Line>RTRCTO,#rtrcto</Line>
+    <Line>MODALS:deep_retract=off</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/TAP,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/BORE,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/BORE,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/BORE,ORIENT,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/BORE,ORIENT,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/BORE,DRAG,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/BORE,DRAG,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=fedrat</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/MILL,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/MILL,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>MODALS:retract_mode=none</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/THRU,RAPTO,#rapto,FEDTO,#-fedto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line>CYCLE/THRU,RAPTO,#rapto,FEDTO,#-fedto,RTRCTO,#rtrcto</Line>
+    <Line>USEWITH:Converted</Line>
+    <Line></Line>
+  </Cycles>
+  <AutoDiff Method="solid" Type="both" Report="on" Uncut="on" Vectors="off" Auto="none" TemporaryDesign="on" Image="off" File="">
+    <Stock Name="Stock"/>
+    <Design Name="Design" Points="" Check="on" Keep="on"/>
+    <Solid>
+      <Gouge Tol="0.1" Hue="0"/>
+      <Excess Tol="0.1" Hue="14"/>
+    </Solid>
+    <Surface>
+      <Gouge Value="20" Hue="11"/>
+      <Gouge Value="1" Hue="0"/>
+      <Gouge Value="0.5" Hue="54"/>
+      <Gouge Value="0.4" Hue="53"/>
+      <Gouge Value="0.3" Hue="52"/>
+      <Gouge Value="0.2" Hue="51"/>
+      <Gouge Value="0.1" Hue="50"/>
+      <Gouge Value="0" Hue="6"/>
+      <Excess Value="5" Hue="11"/>
+      <Excess Value="1" Hue="16"/>
+      <Excess Value="0.5" Hue="59"/>
+      <Excess Value="0.4" Hue="58"/>
+      <Excess Value="0.3" Hue="57"/>
+      <Excess Value="0.2" Hue="56"/>
+      <Excess Value="0.1" Hue="55"/>
+      <Excess Value="0" Hue="6"/>
+      <Minimum Check="off" Tol="0" Hue="0"/>
+    </Surface>
+    <Point>
+      <Gouge Tol="0.1" Distance="0.5"/>
+      <Excess Tol="0.1" Distance="0.5"/>
+      <Normal X="0" Y="0" Z="1" Direction="out"/>
+    </Point>
+    <Profile>
+      <Gouge Tol="0.1" Hue="0"/>
+      <Excess Tol="0.1" Hue="4"/>
+    </Profile>
+    <Region Limits="off" Entire="off" Improve="off">
+      <Minimum X="0" Y="0" Z="0"/>
+      <Maximum X="25" Y="25" Z="25"/>
+    </Region>
+    <Visibility Error="on" Stock="off" Design="on" Tool="off"/>
+    <Translucency Stock="on" Design="on"/>
+  </AutoDiff>
+  <Setup Name="1" Active="on">
+    <Property Export="off" OptiSpunModels="off" StockCheck="off">
+      <Tolerance Model="0.1" NURBS="0.1" Volume="0"/>
+      <Cutting Base="stock" Tol="0.5"/>
+      <Review DoReview="on" DoMaterial="on" DoCutConditions="off"/>
+    </Property>
+    <Report>
+      <File></File>
+    </Report>
+    <Views ActiveViewID="1">
+      <FrontMatrix X1="1" X2="0" X3="0" Y1="0" Y2="1" Y3="0" Z1="0" Z2="0" Z3="1" />
+      <HomeMatrixMachine X1="1" X2="0" X3="0" Y1="0" Y2="1" Y3="0" Z1="0" Z2="0" Z3="1" />
+      <HomeMatrixWorkpiece X1="1" X2="0" X3="0" Y1="0" Y2="1" Y3="0" Z1="0" Z2="0" Z3="1" />
+      <ViewPrimary Name="视图 2" ID="1" Type="machine">
+        <Options Scale="0.17165055871" UseSpinCenter="off" Back="shaded" Draw="shaded edges" Translucency="50" UseAO="on"/>
+        <Position X="3.52079963684" Y="-12.0507774353" Z="0"/>
+        <Rotation I="89.0956692165" J="-1.26978058597" K="-173.330760755"/>
+        <SpinCenter X="0" Y="0" Z="0"/>
+        <Attach>Base</Attach>
+        <Location X="0" Y="0" Width="100" Height="100"
+         Front="0" Order="0" WindowState="normal"/>
+      </ViewPrimary>
+    </Views>
+    <Section>
+    </Section>
+    <Build Loose="keep">
+      <Component Name="Fixture"
+       Subsystem="1"
+       Cut="no" Check="no" MaxDist="0"
+       Type="fixture" Visible="all" Draw="shaded" Select="off">
+        <Appearance Name="Fixture" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x004B4B4B"/>
+        <Attach>Attach</Attach>
+        <Position X="0" Y="0" Z="0"/>
+        <Rotation I="0" J="0" K="0"/>
+        <STEP Unit="millimeter" Normal="outward" Visible="on" Select="off">
+          <File>C:\Users\Administrator\Desktop\xyzac1 完全仿真matlab成功——vreicut - 副本\base1零件修改坐标系ok.stp</File>
+          <EdgeAngle>30</EdgeAngle>
+          <ModelMatrix>
+            <MatrixXAxis X="1" Y="0" Z="0"/>
+            <MatrixYAxis X="0" Y="1" Z="0"/>
+            <MatrixZAxis X="0" Y="0" Z="1"/>
+            <MatrixOrigin X="0" Y="0" Z="0"/>
+          </ModelMatrix>
+        </STEP>
+      </Component>
+      <Component Name="Stock"
+       Subsystem="1"
+       Type="stock" Visible="all" Draw="shaded" Select="off">
+        <Appearance Name="Stock-light Metallic" Ambient="0.1" Diffuse="0.4" Reflect="0.2" Specular="1" Shininess="2" Translucency="1" XRGB="0x00FFD700"/>
+        <Attach>Fixture</Attach>
+        <Position X="0" Y="0" Z="0"/>
+        <Rotation I="0" J="0" K="0"/>
+      </Component>
+      <Component Name="Design"
+       Subsystem="1"
+       Use="yes"
+       Type="design" Visible="none" Draw="shaded" Select="off">
+        <Appearance Name="Design" Ambient="0.2" Diffuse="0.5" Reflect="0.4" Specular="0.8" Shininess="5" Translucency="1" XRGB="0x00C0C0C0"/>
+        <Attach>Stock</Attach>
+        <Position X="0" Y="0" Z="0"/>
+        <Rotation I="0" J="0" K="0"/>
+      </Component>
+      <Component Name="Y"
+       Subsystem="1"
+       Type="linear" Visible="machine" Draw="shaded" Select="off">
+        <Appearance Name="默认" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x006495ED"/>
+        <Attach>Attach</Attach>
+        <Position X="0" Y="0" Z="0"/>
+        <Rotation I="0" J="0" K="0"/>
+        <Link Axis="Y" PartSide="auto" Register="Y" RapidRate="5000"
+         Accel="125" Decel="125" MaxLinearVelocity="5000" MaxCornerVelocity="600">
+        <AxisPriority PriorityGroup="0" PriorityPos="1" InterpolatedPos="on" PriorityNeg="1" InterpolatedNeg="on"/>
+        </Link>
+        <STEP Unit="millimeter" Normal="outward" Visible="on" Select="off">
+          <File>C:\Users\Administrator\Desktop\xyzac1 完全仿真matlab成功——vreicut - 副本\y轴零件完成坐标系更新.stp</File>
+          <EdgeAngle>30</EdgeAngle>
+          <ModelMatrix>
+            <MatrixXAxis X="1" Y="0" Z="0"/>
+            <MatrixYAxis X="0" Y="1" Z="0"/>
+            <MatrixZAxis X="0" Y="0" Z="1"/>
+            <MatrixOrigin X="0" Y="0" Z="0"/>
+          </ModelMatrix>
+        </STEP>
+      </Component>
+      <Component Name="X"
+       Subsystem="1"
+       Type="linear" Visible="machine" Draw="shaded" Select="off">
+        <Appearance Name="默认" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x006495ED"/>
+        <Attach>Y</Attach>
+        <Position X="0" Y="0" Z="9"/>
+        <Rotation I="0" J="0" K="0"/>
+        <Link Axis="X" PartSide="auto" Register="X" RapidRate="5000"
+         Accel="125" Decel="125" MaxLinearVelocity="5000" MaxCornerVelocity="600">
+        <AxisPriority PriorityGroup="0" PriorityPos="1" InterpolatedPos="on" PriorityNeg="1" InterpolatedNeg="on"/>
+        </Link>
+        <STEP Unit="millimeter" Normal="outward" Visible="on" Select="off">
+          <File>C:\Users\Administrator\Desktop\xyzac1 完全仿真matlab成功——vreicut - 副本\x轴零件修改了坐标系方向和位置ok.stp</File>
+          <EdgeAngle>30</EdgeAngle>
+          <ModelMatrix>
+            <MatrixXAxis X="1" Y="0" Z="0"/>
+            <MatrixYAxis X="0" Y="1" Z="0"/>
+            <MatrixZAxis X="0" Y="0" Z="1"/>
+            <MatrixOrigin X="0" Y="0" Z="0"/>
+          </ModelMatrix>
+        </STEP>
+      </Component>
+      <Component Name="A"
+       Subsystem="1"
+       Type="rotary" Visible="machine" Draw="shaded" Select="off">
+        <Appearance Name="默认" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x006495ED"/>
+        <Attach>X</Attach>
+        <Position X="-2" Y="0" Z="23"/>
+        <Rotation I="0" J="0" K="0"/>
+        <Link Axis="X" PartSide="auto" Register="A" RapidRate="5000"
+         Accel="125" Decel="125" MaxLinearVelocity="5000" MaxCornerVelocity="600">
+        <AxisPriority PriorityGroup="0" PriorityPos="1" InterpolatedPos="on" PriorityNeg="1" InterpolatedNeg="on"/>
+        </Link>
+        <STEP Unit="millimeter" Normal="outward" Visible="on" Select="off">
+          <File>C:\Users\Administrator\Desktop\xyzac1 完全仿真matlab成功——vreicut - 副本\a轴零件修改坐标系为旋转轴中点ok.stp</File>
+          <EdgeAngle>30</EdgeAngle>
+          <ModelMatrix>
+            <MatrixXAxis X="1" Y="0" Z="0"/>
+            <MatrixYAxis X="0" Y="1" Z="0"/>
+            <MatrixZAxis X="0" Y="0" Z="1"/>
+            <MatrixOrigin X="0" Y="0" Z="0"/>
+          </ModelMatrix>
+        </STEP>
+      </Component>
+      <Component Name="C"
+       Subsystem="1"
+       Type="rotary" Visible="machine" Draw="shaded" Select="off">
+        <Appearance Name="默认" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x006495ED"/>
+        <Attach>A</Attach>
+        <Position X="0" Y="0" Z="-16"/>
+        <Rotation I="0" J="0" K="0"/>
+        <Link Axis="Z" PartSide="auto" Register="C" RapidRate="5000"
+         Accel="125" Decel="125" MaxLinearVelocity="5000" MaxCornerVelocity="600">
+        <AxisPriority PriorityGroup="0" PriorityPos="1" InterpolatedPos="on" PriorityNeg="1" InterpolatedNeg="on"/>
+        </Link>
+        <Cylinder Radius="15" Height="25" Visible="on" Select="off">
+          <EdgeAngle>30</EdgeAngle>
+          <ModelMatrix>
+            <MatrixXAxis X="1" Y="0" Z="0"/>
+            <MatrixYAxis X="0" Y="1" Z="0"/>
+            <MatrixZAxis X="0" Y="0" Z="1"/>
+            <MatrixOrigin X="0" Y="0" Z="0"/>
+          </ModelMatrix>
+        </Cylinder>
+        <Block Length="5" Width="2" Height="25" Visible="on" Select="off">
+          <EdgeAngle>30</EdgeAngle>
+          <ModelMatrix>
+            <MatrixXAxis X="1" Y="0" Z="0"/>
+            <MatrixYAxis X="0" Y="1" Z="0"/>
+            <MatrixZAxis X="0" Y="0" Z="1"/>
+            <MatrixOrigin X="0" Y="0" Z="25"/>
+          </ModelMatrix>
+        </Block>
+      </Component>
+      <Component Name="Spindle"
+       Subsystem="1"
+       Type="spindle" Visible="machine" Draw="shaded" Select="off">
+        <Appearance Name="默认" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x006495ED"/>
+        <Attach>C</Attach>
+        <Position X="0" Y="0" Z="0"/>
+        <Rotation I="0" J="0" K="0"/>
+        <Link Axis="Z" PartSide="auto" Register="Spindle" RapidRate="5000">
+        </Link>
+      </Component>
+      <Component Name="Tool"
+       Subsystem="1"
+       Type="tool" Visible="machine" Draw="shaded" Select="off">
+        <Appearance Name="默认" Ambient="0.2" Diffuse="0.7" Reflect="0.2" Specular="1" Shininess="6" Translucency="1" XRGB="0x006495ED"/>
+        <Attach>C</Attach>
+        <Position X="0" Y="0" Z="155"/>
+        <Rotation I="0" J="0" K="0"/>
+        <Tool TurretIndex="1"/>
+      </Component>
+      <MachineAttributes>
+        <Component Name="Tool" Visible="machine" Count="0">
+        </Component>
+        <Component Name="Spindle" Visible="machine" Count="0">
+        </Component>
+        <Component Name="C" Visible="machine" Count="2">
+          <Model Visible="on"/>
+          <Model Visible="on"/>
+        </Component>
+        <Component Name="A" Visible="machine" Count="1">
+          <Model Visible="on"/>
+        </Component>
+        <Component Name="X" Visible="machine" Count="1">
+          <Model Visible="on"/>
+        </Component>
+        <Component Name="Y" Visible="machine" Count="1">
+          <Model Visible="on"/>
+        </Component>
+        <Component Name="Design" Visible="none" Count="0">
+        </Component>
+        <Component Name="Stock" Visible="all" Count="0">
+        </Component>
+        <Component Name="Fixture" Visible="all" Count="1">
+          <Model Visible="on"/>
+        </Component>
+        <Component Name="Attach" Visible="machine" Count="0">
+        </Component>
+        <Component Name="Base" Visible="machine" Count="0">
+        </Component>
+      </MachineAttributes>
+    </Build>
+    <NCPrograms Type="gcode">
+      <NCProgram Use="on" Filter="off">
+        <File>C:\Users\Administrator\Desktop\LIANXI.NC</File>
+        <Orient></Orient>
+        <Ident></Ident>
+      </NCProgram>
+      <Init Flag="off"></Init>
+      <Over Flag="off"></Over>
+    </NCPrograms>
+    <Filter Type="arc" Accel="off" Remove="off">
+      <File></File>
+      <Arc XY="on" YZ="on" XZ="on" Fit="0.01" Flat="0.0001"
+       Points="5" Small="0.1" Large="9999"/>
+      <NURBS Tol="0.01" Points="5" Order="4"/>
+    </Filter>
+    <ToolChange List="cutter_desc">
+    </ToolChange>
+    <Motion Fast="20000" Fast_FPR="0" Animation="off" Skip="0" SpinCheck="on" SpindleOn="off"
+     Cycle="full" MaxDist="1" MinMotionDist="1" MaxMotionDist="200" Removal="standard" LimitsCheck="off" CheckCoolant="off"
+     Angle="45" MinLimit="0.025" MaxLimit="0.025" Tol="0" AutoLoadRew="off" AutoLoad="off"/>
+    <Tool Change="tool_num" CutterVisible="all" HolderVisible="all" Draw="translucent" Control="tip"
+     HolderStockCollisionOnOff="on" HolderFixtureCollision="on" CutterFixtureCollision="on" ShankStockCollision="on"
+     HolderStockNearMiss="0" HolderFixtureNearMiss="0" CutterFixtureNearMiss="0" ShankStockDist="0"
+     Gouge="off" Tol="0.10000000149" Excess="off" Minimum="1"
+     MinHeight="0" Clear="0" MinCalcKeep="off"/>
+    <GCode Prog="length_comp" Init="on" Comp="off" Type="scan_convert" Syntax="off" CheckTools="off"
+     Column="0" Accel="off" Feed="0.5" ScanSubs="on">
+      <Table Name="Work Offsets">
+        <Row Index="54" SubIndex="1" Auto="auto">
+          <System>1</System>
+          <From CSystem="off" X="0" Y="0" Z="0">Base</From>
+          <To CSystem="off" X="0" Y="0" Z="0">Stock</To>
+          <AddOffset X="0" Y="0" Z="0" A="0" B="0" C="0" U="0" V="0" W="0" A2="0" B2="0" C2="0" />
+          <RelPosition X="0" Y="0" Z="0" A="0" B="0" C="0" U="0" V="0" W="0" A2="0" B2="0" C2="0" />
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+          <Value>0</Value>
+        </Row>
+      </Table>
+      <Block Skip="/" Apply="immediate">
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+        <Switch>on</Switch>
+      </Block>
+      <Wire XY="0" UV="25" Diameter="0.25"/>
+      <Recent Count="5"/>
+      <Output APT="off">
+        <APT></APT>
+        <Log></Log>
+      </Output>
+      <Modal Macro="mmDEBUG_OFFSETS" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_DELTA_INFO" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_RATE_CALCULATIONS" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_LOOP_LOGIC" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_MACRO_ARGS" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_INTERSECT_POINTS" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_CUTCOM_LOOK_AHEAD" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_CYCLE_VALUES" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_SUBSTITUTION" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_VARIABLES" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_TURNING" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_WIREDM" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_OPTIPATH" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_CONTROL_API" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_TIMING" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_ACTIVE_COMPONENTS" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_COMPOSITE" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_TOOLCHAIN" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_CONTROL_SUBS" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDEBUG_TILTED_PLANE" Value="mmNO_TEXT"/>
+      <Modal Macro="mmSEND_ERROR" Value="mmTO_LOG_N_SCREEN"/>
+      <Modal Macro="mmSEND_WARN" Value="mmTO_LOG"/>
+      <Modal Macro="mmSEND_INFO" Value="mmTO_LOG"/>
+      <Modal Macro="mmSEND_DEBUG" Value="mmTO_LOG"/>
+      <Modal Macro="mmSEND_MACRO_MODAL" Value="mmTO_LOG"/>
+      <Modal Macro="mmSEND_INPUT" Value="mmTO_LOG"/>
+      <Modal Macro="mmSEND_OUTPUT" Value="mmTO_OUTPUT"/>
+      <Modal Macro="mmOUTPUT_FILENAME_FORMAT" Value="mmLOCAL_FILENAME"/>
+      <Modal Macro="mmOUTPUT_SEQUENCE_NUMBERS" Value="mmYES_TEXT"/>
+      <Modal Macro="mmDISPLAY_ERRORS_DURING_SCAN" Value="mmNO_TEXT"/>
+      <Modal Macro="mmDISPLAY_DUPLICATE_VAR_DEF_ERRORS" Value="mmNO_TEXT"/>
+    </GCode>
+    <APT Machine="mill" Unit="millimeter" Multax="on" Clear="100"
+     Rapid="linear" Major="warn">
+      <Angle Maximum="45" Reset="90"/>
+      <Circle Process="on" Reverse="off" Chords="off" FourAxis="off" Tolerance="0"/>
+      <Tool Reset="off"/>
+      <Matrix Process="off"/>
+      <Home Motion="from" Distance="25"/>
+      <Rotation Philosophy="table" Angle="relative" Direction="shortest"
+       Rotate="ignore" Rotabl="ignore" Rothed="ignore">
+        <Center X="0" Y="0" Z="0"/>
+      </Rotation>
+      <Turn>#zval, #xval</Turn>
+      <CycleSet>VERICUT</CycleSet>
+    </APT>
+    <CSystems Simulation="off">
+      <Machine></Machine>
+      <CSystem Name="Csys 1" Type="component" Visible="all" XRGB="0x0000FFFF" Transition="off" NormalType="0" Select="off" UseColor="off">
+        <Attach>Stock</Attach>
+        <Position X="0" Y="0" Z="0"/>
+        <Rotation I="0" J="0" K="0"/>
+      </CSystem>
+    </CSystems>
+    <IP_SvFiles Count="0" IP_Project="">
+    </IP_SvFiles>
+    <ToolMan>
+      <Library>C:\Users\Administrator\uu.tls</Library>
+      <ActiveStockMatRecords>
+      </ActiveStockMatRecords>
+    </ToolMan>
+    <Control>
+      <File>D:\Program Files\CGTech\VERICUT 9.0.1\library\fan18m.ctl</File>
+      <VNCext VNCexternal="off"/>
+      <TNCkinematics Index="0"/>
+      <TNCtoolnum Flag="off"/>
+      <TNCskipTransfer Flag="off"/>
+      <TNCBlk Flag="on"/>
+    </Control>
+    <Machine Up="Z+">
+      <File>C:\Users\Administrator\Desktop\5轴vericut仿真\yyy.mch</File>
+      <Collision Detect="off" Ignore="active">
+      </Collision>
+      <Travel Beyond="on" LogError="off" Hue="0"/>
+    </Machine>
+    <Inspect>
+    </Inspect>
+    <DieSink Animation="off" Speed="100">
+      <Stock></Stock>
+      <Burned Display="off"/>
+    </DieSink>
+    <Optimization>
+      <Material>Default</Material>
+      <Machine>Default</Machine>
+      <Settings Over="100" AptDecimals="10" Air="-1" Breakup="off" Resolution="auto" Distance="0" Entry="0" Exit="0"/>
+      <OutputFile>*.opti</OutputFile>
+      <Learn Append="off" Update="off" Reset="off" Change="-1" Clean="-1" Minimum="-1" Maximum="-1" Air="-1">
+        <Library></Library>
+      </Learn>
+      <ForceMaterialDir>d:\Program Files\CGTech\VERICUT 9.0.1\samples\\Force</ForceMaterialDir>
+      <ForceOutput View="off" AutoSave="off"/>
+    </Optimization>
+    <SetupPlans>
+    </SetupPlans>
+    <Status Subsystem="1" Group="1,2,3,4,5,6,7,8,9">
+    </Status>
+    <WordDisplay Variables="on"/>
+    <HUD Translucency="1" Current="-16776961" Text="-16777216" File="-16777216" Program="13" Label="-16777216" Value="-16776961" Status="12">
+      <Program>
+        <Box Name="盒子" View="" Count="6">0,1,10,30,400,400</Box>
+      </Program>
+      <Status>
+      </Status>
+    </HUD>
+  </Setup>
+  <Layouts>
+  </Layouts>
+  <Preview Image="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"/>
+</VcProject>
